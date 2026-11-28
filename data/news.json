@@ -1,14 +1,140 @@
 {
-  "updatedAt": "2026-11-28T07:57:47.213572+00:00",
+  "updatedAt": "2026-11-28T16:56:20.341213+00:00",
   "articles": [
     {
-      "title": "17:25 МСК: Прямая трансляция свободных заездов",
+      "title": "Фотогалерея: Гран При Катара, суббота",
+      "url": "https://www.f1news.ru/gallery/v/2026/gp/qatar/2811/",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T16:01:00+00:00",
+      "category": "racing",
+      "image": ""
+    },
+    {
+      "title": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
+      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-11-28T15:36:53+00:00",
+      "category": "racing",
+      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8mQ86/s6/andrea-kimi-antonelli-mercedes-2.jpg"
+    },
+    {
+      "title": "20:55 МСК: Прямая трансляция квалификации",
       "url": "https://www.f1news.ru/news/f1-119347.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-11-27T23:00:00+00:00",
+      "publishedAt": "2026-11-28T15:35:00+00:00",
       "category": "racing",
       "image": "https://c.f1news.ru/userfiles/119347-175.jpg"
+    },
+    {
+      "title": "Кими Антонелли лидирует в третьей тренировке",
+      "url": "https://www.f1news.ru/Championship/2026/qatar/saturday-free.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T15:34:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/184568.jpg"
+    },
+    {
+      "title": "Две команды нарушили правило комендантского часа",
+      "url": "https://www.f1news.ru/news/f1-193181.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T14:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mclaren/193181.jpg"
+    },
+    {
+      "title": "Мотор Ferrari V10 с машины Шумахера выставлен на торги",
+      "url": "https://www.f1news.ru/news/f1-193180.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T13:34:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/mschumacher/193180.jpg"
+    },
+    {
+      "title": "Мекис: Макс каждый день выкладывается на 1000%",
+      "url": "https://www.f1news.ru/interview/mekies/193179.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T12:55:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mekies/193179.jpg"
+    },
+    {
+      "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
+      "url": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-11-28T12:04:31+00:00",
+      "category": "tech",
+      "image": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg"
+    },
+    {
+      "title": "Мика Сало отметит завершение карьеры участием в ралли",
+      "url": "https://www.f1news.ru/news/autosport-193178.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T11:03:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/salo/193178.jpg"
+    },
+    {
+      "title": "Why Williams breached the 2025 F1 cost cap",
+      "url": "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-11-28T10:41:51+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg"
+    },
+    {
+      "title": "У Стролла проблемы со здоровьем",
+      "url": "https://www.f1news.ru/news/f1-193177.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T10:19:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/stroll/193177.jpg"
+    },
+    {
+      "title": "Комацу: Берман демонстрирует качества подлинного лидера",
+      "url": "https://www.f1news.ru/news/f1-193176.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T09:30:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bearman/193176.jpg"
+    },
+    {
+      "title": "В Hankook планируют участвовать в тендере на поставку шин",
+      "url": "https://www.f1news.ru/news/f1-193175.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T09:17:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/193175.jpg"
+    },
+    {
+      "title": "100% wear in 15 laps – F1’s tyre challenges in Qatar far more extreme than Pirelli expected",
+      "url": "https://www.autosport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-far-more-extreme-than-pirelli-expected/10878519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-11-28T09:11:29+00:00",
+      "category": "tech",
+      "image": "https://cdn-1.motorsport.com/images/amp/6O7z5j56/s6/pierre-gasly-alpine.jpg"
+    },
+    {
+      "title": "Hankook poised to enter race for F1 tyre supply contract",
+      "url": "https://www.autosport.com/f1/news/hankook-poised-to-enter-race-for-f1-tyre-supply-contract/10878399/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-11-28T08:00:03+00:00",
+      "category": "tech",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QGyxNY/s6/gettyimages-2257247174.jpg"
     },
     {
       "title": "Ожидания Pirelli в плане износа и деградации подтвердились",
@@ -65,69 +191,6 @@
       "image": "https://c.f1news.ru/userfiles/bearman/193169.jpg"
     },
     {
-      "title": "Габриэль Бортолето: Позитивная пятница",
-      "url": "https://www.f1news.ru/news/f1-193168.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T20:06:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bortoleto/193168.jpg"
-    },
-    {
-      "title": "Джек Кроуфорд: В Катаре интересно пилотировать Формулу 1",
-      "url": "https://www.f1news.ru/news/f1-193167.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T19:56:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/crawford/193167.jpg"
-    },
-    {
-      "title": "Гасли: Вылет стал следствием комбинации факторов",
-      "url": "https://www.f1news.ru/news/f1-193166.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T19:50:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/gasly/193166.jpg"
-    },
-    {
-      "title": "Ландо Норрис: По скорости мы на уровне Red Bull",
-      "url": "https://www.f1news.ru/news/f1-193165.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T19:36:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/norris/193165.jpg"
-    },
-    {
-      "title": "Кими Антонелли: Мы продуктивно поработали",
-      "url": "https://www.f1news.ru/news/f1-193164.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T19:24:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193164.jpg"
-    },
-    {
-      "title": "Ферстаппен: Гонщики Mercedes выглядят намного быстрее",
-      "url": "https://www.f1news.ru/news/f1-193163.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T19:13:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/max_verstappen/193163.jpg"
-    },
-    {
-      "title": "Фотогалерея: Гран При Катара, пятница",
-      "url": "https://www.f1news.ru/gallery/v/2026/gp/qatar/2711/",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T18:45:00+00:00",
-      "category": "racing",
-      "image": ""
-    },
-    {
       "title": "F1 Qatar GP: Antonelli remains on top in FP2 stalled by two red flags",
       "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -135,69 +198,6 @@
       "publishedAt": "2026-11-27T18:20:55+00:00",
       "category": "racing",
       "image": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes-3.jpg"
-    },
-    {
-      "title": "Кими Антонелли быстрее всех во второй тренировке",
-      "url": "https://www.f1news.ru/Championship/2026/qatar/friday-free.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T18:16:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/184567.jpg"
-    },
-    {
-      "title": "Audi loses F1 appeal over Tsunoda’s Italian GP restart – here’s why",
-      "url": "https://www.autosport.com/f1/news/audi-appeal-against-yuki-tsunoda-dismissed-heres-why/10878359/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-27T17:58:05+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg"
-    },
-    {
-      "title": "FIA: Протест Audi отклонён",
-      "url": "https://www.f1news.ru/news/f1-193159.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T17:26:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/tsunoda/193159.jpg"
-    },
-    {
-      "title": "FIA details F1 engine freeze and imposes testing restrictions ahead of V8 return",
-      "url": "https://www.autosport.com/f1/news/fia-details-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-27T17:14:37+00:00",
-      "category": "tech",
-      "image": "https://cdn-1.motorsport.com/images/amp/YMXbRdK2/s6/arvid-lindblad-racing-bulls-la-2.jpg"
-    },
-    {
-      "title": "F1 Qatar GP: Antonelli leads Russell in opening practice",
-      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp1-report-10878259/10878259/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-27T14:39:27+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/YP74Vj82/s6/andrea-kimi-antonelli-mercedes-2.jpg"
-    },
-    {
-      "title": "Sainz proposes intriguing DRS solution for F1 2030",
-      "url": "https://www.autosport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-27T11:48:18+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/YN7vBrV6/s6/carlos-sainz-williams-2.jpg"
-    },
-    {
-      "title": "Honda can't find an issue after Fernando Alonso's intriguing \"broken engine\" radio message",
-      "url": "https://www.autosport.com/f1/news/why-fernando-alonso-reported-a-broken-engine-in-las-vegas-but-honda-cant-find-an-issue/10878121/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-27T11:03:47+00:00",
-      "category": "tech",
-      "image": "https://cdn-1.motorsport.com/images/amp/YK15zBk0/s6/fernando-alonso-aston-martin-r.jpg"
     }
   ]
 }
