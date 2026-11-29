@@ -1,14 +1,176 @@
 {
-  "updatedAt": "2026-11-28T16:56:20.341213+00:00",
+  "updatedAt": "2026-11-29T01:21:58.716520+00:00",
   "articles": [
+    {
+      "title": "18:50 МСК: Прямая трансляция гонки",
+      "url": "https://www.f1news.ru/news/f1-119347.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T22:10:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/119347-175.jpg"
+    },
+    {
+      "title": "Гран При Катара: Стартовое поле",
+      "url": "https://www.f1news.ru/Championship/2026/qatar/grid.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T22:05:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/184570.jpg"
+    },
+    {
+      "title": "Гран При Катара: Прогноз погоды на гонку",
+      "url": "https://www.f1news.ru/news/f1-193198.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T22:00:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/178645.jpg"
+    },
+    {
+      "title": "Pirelli: Ключевым фактором станет умение экономить резину",
+      "url": "https://www.f1news.ru/news/f1-193200.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T21:55:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/pirelli/193200.jpg"
+    },
+    {
+      "title": "Бортолето: Нам не хватило скорости для выхода в финал",
+      "url": "https://www.f1news.ru/news/f1-193199.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T21:41:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bortoleto/193199.jpg"
+    },
+    {
+      "title": "Пьер Гасли: Трасса в Катаре не подходит нашей машине",
+      "url": "https://www.f1news.ru/news/f1-193197.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T21:32:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/gasly/193197.jpg"
+    },
+    {
+      "title": "Арвид Линдблад: Я очень доволен результатом",
+      "url": "https://www.f1news.ru/news/f1-193196.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T21:21:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/lindblad/193196.jpg"
+    },
+    {
+      "title": "Verstappen points out why Mercedes has dominated in Qatar",
+      "url": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-11-28T21:16:14+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg"
+    },
+    {
+      "title": "Валттери Боттас: Мы ближе к Aston Martin, чем ожидали",
+      "url": "https://www.f1news.ru/news/f1-193195.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T21:02:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bottas/193195.jpg"
+    },
+    {
+      "title": "Леклер: Пытаемся во всем разобраться, но решения пока нет",
+      "url": "https://www.f1news.ru/news/f1-193194.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T20:47:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hamilton/193194.jpg"
+    },
+    {
+      "title": "Оливер Берман: Я обрадовался так, словно выиграл поул",
+      "url": "https://www.f1news.ru/news/f1-193193.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T20:36:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bearman/193193.jpg"
+    },
+    {
+      "title": "Сайнс: Не удалось вывести шины в рабочий режим",
+      "url": "https://www.f1news.ru/news/f1-193192.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T20:35:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/albon_1/193192.jpg"
+    },
+    {
+      "title": "Рафаэль Камара потеряет три позиции на старте в Катаре",
+      "url": "https://www.f1news.ru/news/f1-193191.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T20:16:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bortoleto/193191.jpg"
+    },
+    {
+      "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
+      "url": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-11-28T19:59:06+00:00",
+      "category": "racing",
+      "image": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg"
+    },
+    {
+      "title": "Ферстаппен: Мы уступаем соперникам в быстрых поворотах",
+      "url": "https://www.f1news.ru/news/f1-193190.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T19:54:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hadjar_1/193190.jpg"
+    },
+    {
+      "title": "Майк Крак: Квалификация подтвердила расстановку сил",
+      "url": "https://www.f1news.ru/news/f1-193189.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T19:46:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/stroll/193189.jpg"
+    },
+    {
+      "title": "Расселл: В этот уик-энд машина работает прекрасно",
+      "url": "https://www.f1news.ru/news/f1-193188.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-28T19:38:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/russell/193188.jpg"
+    },
     {
       "title": "Фотогалерея: Гран При Катара, суббота",
       "url": "https://www.f1news.ru/gallery/v/2026/gp/qatar/2811/",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-11-28T16:01:00+00:00",
+      "publishedAt": "2026-11-28T19:27:00+00:00",
       "category": "racing",
-      "image": ""
+      "image": "https://c.f1news.ru/userfiles/193183.jpg"
+    },
+    {
+      "title": "F1 Qatar GP: Russell beats Antonelli to pole",
+      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-11-28T19:15:17+00:00",
+      "category": "racing",
+      "image": "https://cdn-1.motorsport.com/images/amp/6zoDagl0/s6/george-russell-mercedes-2.jpg"
     },
     {
       "title": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
@@ -20,51 +182,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/0Zq8mQ86/s6/andrea-kimi-antonelli-mercedes-2.jpg"
     },
     {
-      "title": "20:55 МСК: Прямая трансляция квалификации",
-      "url": "https://www.f1news.ru/news/f1-119347.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-28T15:35:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/userfiles/119347-175.jpg"
-    },
-    {
-      "title": "Кими Антонелли лидирует в третьей тренировке",
-      "url": "https://www.f1news.ru/Championship/2026/qatar/saturday-free.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-28T15:34:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/184568.jpg"
-    },
-    {
-      "title": "Две команды нарушили правило комендантского часа",
-      "url": "https://www.f1news.ru/news/f1-193181.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-28T14:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mclaren/193181.jpg"
-    },
-    {
-      "title": "Мотор Ferrari V10 с машины Шумахера выставлен на торги",
-      "url": "https://www.f1news.ru/news/f1-193180.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-28T13:34:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/mschumacher/193180.jpg"
-    },
-    {
-      "title": "Мекис: Макс каждый день выкладывается на 1000%",
-      "url": "https://www.f1news.ru/interview/mekies/193179.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-28T12:55:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mekies/193179.jpg"
-    },
-    {
       "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
       "url": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -74,15 +191,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg"
     },
     {
-      "title": "Мика Сало отметит завершение карьеры участием в ралли",
-      "url": "https://www.f1news.ru/news/autosport-193178.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-28T11:03:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/salo/193178.jpg"
-    },
-    {
       "title": "Why Williams breached the 2025 F1 cost cap",
       "url": "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -90,114 +198,6 @@
       "publishedAt": "2026-11-28T10:41:51+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg"
-    },
-    {
-      "title": "У Стролла проблемы со здоровьем",
-      "url": "https://www.f1news.ru/news/f1-193177.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-28T10:19:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/stroll/193177.jpg"
-    },
-    {
-      "title": "Комацу: Берман демонстрирует качества подлинного лидера",
-      "url": "https://www.f1news.ru/news/f1-193176.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-28T09:30:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bearman/193176.jpg"
-    },
-    {
-      "title": "В Hankook планируют участвовать в тендере на поставку шин",
-      "url": "https://www.f1news.ru/news/f1-193175.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-28T09:17:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/193175.jpg"
-    },
-    {
-      "title": "100% wear in 15 laps – F1’s tyre challenges in Qatar far more extreme than Pirelli expected",
-      "url": "https://www.autosport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-far-more-extreme-than-pirelli-expected/10878519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-28T09:11:29+00:00",
-      "category": "tech",
-      "image": "https://cdn-1.motorsport.com/images/amp/6O7z5j56/s6/pierre-gasly-alpine.jpg"
-    },
-    {
-      "title": "Hankook poised to enter race for F1 tyre supply contract",
-      "url": "https://www.autosport.com/f1/news/hankook-poised-to-enter-race-for-f1-tyre-supply-contract/10878399/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-28T08:00:03+00:00",
-      "category": "tech",
-      "image": "https://cdn-1.motorsport.com/images/amp/24QGyxNY/s6/gettyimages-2257247174.jpg"
-    },
-    {
-      "title": "Ожидания Pirelli в плане износа и деградации подтвердились",
-      "url": "https://www.f1news.ru/news/f1-193174.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T21:33:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/pirelli/193174.jpg"
-    },
-    {
-      "title": "Шарль Леклер: Мы уступаем довольно много",
-      "url": "https://www.f1news.ru/news/f1-193173.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T21:09:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/hamilton/193173.jpg"
-    },
-    {
-      "title": "Сайнс: Трасса в Катаре не подходит нашей машине",
-      "url": "https://www.f1news.ru/news/f1-193172.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T20:59:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/albon_1/193172.jpg"
-    },
-    {
-      "title": "Перес: Мы знали, что на этой трассе будут трудности",
-      "url": "https://www.f1news.ru/news/f1-193171.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T20:58:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/perez/193171.jpg"
-    },
-    {
-      "title": "Лиам Лоусон: У нас быстрая машина, это радует",
-      "url": "https://www.f1news.ru/news/f1-193170.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T20:38:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/lindblad/193170.jpg"
-    },
-    {
-      "title": "Камара: С каждой сессией я всё лучше адаптируюсь",
-      "url": "https://www.f1news.ru/news/f1-193169.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-27T20:35:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bearman/193169.jpg"
-    },
-    {
-      "title": "F1 Qatar GP: Antonelli remains on top in FP2 stalled by two red flags",
-      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-27T18:20:55+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes-3.jpg"
     }
   ]
 }
