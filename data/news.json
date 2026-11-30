@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-29T22:43:07.287084+00:00",
+  "updatedAt": "2026-11-30T08:36:32.668644+00:00",
   "articles": [
+    {
+      "title": "DHL Fastest Pit Stop Award: Лучший пит-стоп у Racing Bulls",
+      "url": "https://www.f1news.ru/news/f1-193232.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-11-30T08:26:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/lawson_1/193232.jpg"
+    },
     {
       "title": "Гран При Катара: Все цитаты уик-энда",
       "url": "https://www.f1news.ru/news/f1-192748.html",
@@ -20,7 +29,7 @@
       "image": "https://c.f1news.ru/userfiles/184574.jpg"
     },
     {
-      "title": "Lewis Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
+      "title": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
       "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
       "language": "en",
@@ -153,15 +162,6 @@
       "publishedAt": "2026-11-29T18:08:00+00:00",
       "category": "tech",
       "image": "https://c.f1news.ru/userfiles/antonelli/193220.jpg"
-    },
-    {
-      "title": "Фотогалерея: Гран При Катара, воскресенье",
-      "url": "https://www.f1news.ru/gallery/v/2026/gp/qatar/2911/",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-11-29T18:07:00+00:00",
-      "category": "racing",
-      "image": ""
     },
     {
       "title": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
