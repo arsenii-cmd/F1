@@ -1,6 +1,177 @@
 {
-  "updatedAt": "2026-12-01T22:45:46.147133+00:00",
+  "updatedAt": "2026-12-02T21:41:03.307417+00:00",
   "articles": [
+    {
+      "title": "Гран При Абу-Даби: Пять прямых трансляций",
+      "url": "https://www.f1news.ru/news/f1-119347.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T21:40:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/119347-176.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Точка самого серьёзного торможения",
+      "url": "https://www.f1news.ru/news/f1-193244.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T21:35:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/190741.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Этап конкурса прогнозов",
+      "url": "https://www.f1news.ru/news/f1-193283.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T21:30:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/193283.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Ставки букмекеров",
+      "url": "https://www.f1news.ru/news/f1-193281.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T21:25:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/193281.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Круглые числа",
+      "url": "https://www.f1news.ru/Championship/2026/abudhabi/stats.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T21:20:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/184479.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Превью этапа",
+      "url": "https://www.f1news.ru/Championship/2026/abudhabi/preview.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T21:15:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/179094.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Комментарии перед этапом",
+      "url": "https://www.f1news.ru/Championship/2026/abudhabi/beforerace.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T21:10:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/184576.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Трасса и статистика",
+      "url": "https://www.f1news.ru/Championship/2026/abudhabi/index.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T21:05:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/117612.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Прогноз погоды на уик-энд",
+      "url": "https://www.f1news.ru/news/f1-193263.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T21:00:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/157499.jpg"
+    },
+    {
+      "title": "Пол Уильямс об особенностях Гран При Абу-Даби",
+      "url": "https://www.f1news.ru/news/f1-193287.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T20:21:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/Paul_Williams/192293.jpg"
+    },
+    {
+      "title": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
+      "url": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-02T17:00:03+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y7Q4qp6/s6/max-verstappen-red-bull-racing-2.jpg"
+    },
+    {
+      "title": "Тесты за Cadillac проведут Чжоу и Другович",
+      "url": "https://www.f1news.ru/news/f1-193286.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T16:05:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/cadillacf1/193286.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Изменения на трассе и зона обгонов",
+      "url": "https://www.f1news.ru/news/f1-193285.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T16:03:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/fia/193285.jpg"
+    },
+    {
+      "title": "Витантонио Лиуцци – третий стюард Гран При Абу-Даби",
+      "url": "https://www.f1news.ru/news/f1-193284.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T15:26:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/liuzzi/185668.jpg"
+    },
+    {
+      "title": "Ферстаппен подтвердил участие в «24 часах Дайтоны»",
+      "url": "https://www.f1news.ru/news/f1-193282.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T15:18:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/max_verstappen/192135.jpg"
+    },
+    {
+      "title": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
+      "url": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-02T15:05:09+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg"
+    },
+    {
+      "title": "Вольфф: Этап обещает быть непростым, но интересным",
+      "url": "https://www.f1news.ru/news/f1-193280.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T14:34:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/wolff/190994.jpg"
+    },
+    {
+      "title": "Туукка Тапонен дебютирует в Формуле 2 в Абу-Даби",
+      "url": "https://www.f1news.ru/news/autosport-193279.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-02T14:33:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193279.jpg"
+    },
+    {
+      "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
+      "url": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-02T13:02:01+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg"
+    },
     {
       "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
       "url": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -9,87 +180,6 @@
       "publishedAt": "2026-12-01T17:00:38+00:00",
       "category": "racing",
       "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg"
-    },
-    {
-      "title": "Андреа Стелла проспорил инженерам McLaren пиццу",
-      "url": "https://www.f1news.ru/news/f1-193261.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T16:37:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/stella/193261.jpg"
-    },
-    {
-      "title": "В McLaren готовы к финальному этапу сезона",
-      "url": "https://www.f1news.ru/news/f1-193260.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T16:02:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mclaren/193260.jpg"
-    },
-    {
-      "title": "Вести: Машина в Абу-Даби проходит настоящую проверку",
-      "url": "https://www.f1news.ru/news/f1-193259.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T15:49:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/mercedes/193259.jpg"
-    },
-    {
-      "title": "Формула 2: Ноэль Леон переходит в Rodin Motorsport",
-      "url": "https://www.f1news.ru/news/autosport-193258.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T15:10:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193258.jpg"
-    },
-    {
-      "title": "Компания Гордона Марри отрицает обвинения McLaren",
-      "url": "https://www.f1news.ru/news/f1-193257.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T14:48:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mclaren/193257.jpg"
-    },
-    {
-      "title": "В Pirelli готовятся не только к финалу сезона, но и к тестам",
-      "url": "https://www.f1news.ru/news/f1-193256.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T13:29:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/pirelli/193256.jpg"
-    },
-    {
-      "title": "Оливер Берман: Постараемся сохранить седьмое место",
-      "url": "https://www.f1news.ru/news/f1-193255.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T13:07:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bearman/193255.jpg"
-    },
-    {
-      "title": "Мика Хаккинен о том, как ему не удалось вернуться в Ф1",
-      "url": "https://www.f1news.ru/news/f1-193254.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T12:48:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mhakkinen/193254.jpg"
-    },
-    {
-      "title": "FIA отреагировала на опасный эпизод с маршалом в Катаре",
-      "url": "https://www.f1news.ru/news/f1-193253.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T12:21:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/fia/193253.jpg"
     },
     {
       "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
@@ -101,24 +191,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/0o5AarjY/s6/lewis-hamilton-ferrari-vsc-end-3.jpg"
     },
     {
-      "title": "Бортолето: Сделаем всё возможное, чтобы опередить Haas",
-      "url": "https://www.f1news.ru/news/f1-193252.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T11:46:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bortoleto/193252.jpg"
-    },
-    {
-      "title": "Honda протестирует в Абу-Даби новое ПО двигателя",
-      "url": "https://www.f1news.ru/news/f1-193251.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T10:39:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/astonmartin/193251.jpg"
-    },
-    {
       "title": "What would you like to ask Juan Pablo Montoya?",
       "url": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -126,78 +198,6 @@
       "publishedAt": "2026-12-01T10:07:47+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/YBVokDzY/s6/juan-pablo-montoya-2.jpg"
-    },
-    {
-      "title": "Формула 2: Мари Боя переходит в Van Amersfoort Racing",
-      "url": "https://www.f1news.ru/news/autosport-193250.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T09:44:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193250.jpg"
-    },
-    {
-      "title": "Ф2: Ямакоши будет выступать за DAMS в 2027-м",
-      "url": "https://www.f1news.ru/news/autosport-193249.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T09:24:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193249.jpg"
-    },
-    {
-      "title": "Ферстаппен: Иногда такие уик-энды тоже приносят пользу",
-      "url": "https://www.f1news.ru/news/f1-193248.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/max_verstappen/193248.jpg"
-    },
-    {
-      "title": "Эстебан Окон не сможет заменить Стролла в Абу-Даби",
-      "url": "https://www.f1news.ru/news/f1-193247.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T08:39:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/stroll/193247.jpg"
-    },
-    {
-      "title": "Сайнс: Хочется, чтобы этот сезон поскорее закончился",
-      "url": "https://www.f1news.ru/news/f1-193246.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-01T07:47:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/sainz-junior/193246.jpg"
-    },
-    {
-      "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
-      "url": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-30T14:56:30+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg"
-    },
-    {
-      "title": "Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
-      "url": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-30T10:36:11+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/0qgK1MQY/s6/lance-stroll-aston-martin-raci-2.jpg"
-    },
-    {
-      "title": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
-      "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-11-29T22:12:58+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg"
     }
   ]
 }
