@@ -1,14 +1,140 @@
 {
-  "updatedAt": "2026-12-04T01:10:52.635447+00:00",
+  "updatedAt": "2026-12-04T13:54:10.776768+00:00",
   "articles": [
     {
-      "title": "12:25 МСК: Прямая трансляция свободных заездов",
+      "title": "Вассёр: Важно как можно лучше начать следующий сезон",
+      "url": "https://www.f1news.ru/news/f1-193333.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T13:10:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vasseur/193333.jpg"
+    },
+    {
+      "title": "15:55 МСК: Прямая трансляция свободных заездов",
       "url": "https://www.f1news.ru/news/f1-119347.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-03T21:00:00+00:00",
+      "publishedAt": "2026-12-04T12:40:00+00:00",
       "category": "racing",
       "image": "https://c.f1news.ru/userfiles/119347-176.jpg"
+    },
+    {
+      "title": "Формула 2: Фредди Слейтер завоевал поул в Абу-Даби",
+      "url": "https://www.f1news.ru/news/autosport-193332.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T11:55:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193332.jpg"
+    },
+    {
+      "title": "Нико Хюлкенберг превысил скорость на пит-лейн",
+      "url": "https://www.f1news.ru/news/f1-193331.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T11:08:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hulkenberg/193331.jpg"
+    },
+    {
+      "title": "Фотогалерея: Гран При Абу-Даби, пятница",
+      "url": "https://www.f1news.ru/gallery/v/2026/gp/abudhabi/0412/",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T10:47:00+00:00",
+      "category": "racing",
+      "image": ""
+    },
+    {
+      "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-04T10:38:24+00:00",
+      "category": "racing",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg"
+    },
+    {
+      "title": "Ферстаппен быстрее всех в первой тренировке",
+      "url": "https://www.f1news.ru/Championship/2026/abudhabi/friday-free.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T10:34:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193329.jpg"
+    },
+    {
+      "title": "Технические новинки, представленные в Абу-Даби",
+      "url": "https://www.f1news.ru/tech/193327.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T09:56:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/193327-1.jpg"
+    },
+    {
+      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
+      "url": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-04T09:40:16+00:00",
+      "category": "racing",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg"
+    },
+    {
+      "title": "Мари Боя и Джек Кроуфорд проведут тесты с Aston Martin",
+      "url": "https://www.f1news.ru/news/f1-193326.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T09:15:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/astonmartin/193326.jpg"
+    },
+    {
+      "title": "Умер дядя Макса Ферстаппена",
+      "url": "https://www.f1news.ru/news/f1-193325.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T08:51:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/max_verstappen/193325.jpg"
+    },
+    {
+      "title": "Гонщики Ф1 собрались на традиционный общий ужин",
+      "url": "https://www.f1news.ru/news/f1-193324.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T07:44:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/antonelli/193324.jpg"
+    },
+    {
+      "title": "Антонелли показал раскраску шлема к финальной гонке",
+      "url": "https://www.f1news.ru/news/f1-193323.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T07:29:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/antonelli/193323.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Элементы силовых установок",
+      "url": "https://www.f1news.ru/news/f1-193322.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T06:36:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/fia/190564.jpg"
+    },
+    {
+      "title": "В Mercedes нарушили правило комендантского часа",
+      "url": "https://www.f1news.ru/news/f1-193321.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-04T06:13:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mercedes/193321.jpg"
     },
     {
       "title": "Валттери Боттас: Работа над новой машиной идёт по плану",
@@ -47,114 +173,6 @@
       "image": "https://c.f1news.ru/userfiles/krack/193318.jpg"
     },
     {
-      "title": "Камара: В Абу-Даби постараемся сделать шаг вперёд",
-      "url": "https://www.f1news.ru/news/f1-193317.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T16:05:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/camara_1/193317.jpg"
-    },
-    {
-      "title": "Пиастри: Нам по силам бороться с Mercedes и Red Bull",
-      "url": "https://www.f1news.ru/news/f1-193316.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T16:03:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/piastri/193316.jpg"
-    },
-    {
-      "title": "Расселл: Я просто жду, когда закончится этот уик-энд",
-      "url": "https://www.f1news.ru/news/f1-193315.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T15:57:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/russell/193315.jpg"
-    },
-    {
-      "title": "Оливер Берман: В этом сезоне я сделал шаг вперёд",
-      "url": "https://www.f1news.ru/news/f1-193314.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T15:35:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bearman/193314.jpg"
-    },
-    {
-      "title": "Франко Колапинто: В некоторых аспектах мы уступаем",
-      "url": "https://www.f1news.ru/news/f1-193313.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T15:30:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/colapinto/193313.jpg"
-    },
-    {
-      "title": "Хаджар: Странно, что сложности были на двух этапах подряд",
-      "url": "https://www.f1news.ru/news/f1-193312.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T15:16:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/hadjar_1/193312.jpg"
-    },
-    {
-      "title": "Сайнс: Надеюсь, новая машина будет конкурентоспособнее",
-      "url": "https://www.f1news.ru/news/f1-193311.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T15:10:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/sainz-junior/193311.jpg"
-    },
-    {
-      "title": "Фотогалерея: Гран При Абу-Даби, четверг",
-      "url": "https://www.f1news.ru/gallery/v/2026/gp/abudhabi/0312/",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T14:55:00+00:00",
-      "category": "racing",
-      "image": ""
-    },
-    {
-      "title": "Нико Хюлкенберг: В Формуле 1 нет коротких путей к успеху",
-      "url": "https://www.f1news.ru/news/f1-193310.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T14:45:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/hulkenberg/193310.jpg"
-    },
-    {
-      "title": "Леклер: Мы с Льюисом чётко формулируем свои пожелания",
-      "url": "https://www.f1news.ru/news/f1-193309.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T14:43:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/leclerc/193309.jpg"
-    },
-    {
-      "title": "Лоусон: Я очень доволен своей позицией в чемпионате",
-      "url": "https://www.f1news.ru/news/f1-193308.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T14:34:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/lawson_1/193308.jpg"
-    },
-    {
-      "title": "Пьер Гасли: Я по-прежнему чувствую себя молодым",
-      "url": "https://www.f1news.ru/news/f1-193307.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-03T13:41:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/gasly/193307.jpg"
-    },
-    {
       "title": "Herta will not be Cadillac reserve driver in F1 2027",
       "url": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -180,24 +198,6 @@
       "publishedAt": "2026-12-03T12:16:06+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis--2.jpg"
-    },
-    {
-      "title": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\"",
-      "url": "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-03T11:58:40+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/6b8ZAXr2/s6/valtteri-bottas-cadillac-racin-3.jpg"
-    },
-    {
-      "title": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
-      "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-03T10:06:58+00:00",
-      "category": "tech",
-      "image": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes.jpg"
     }
   ]
 }
