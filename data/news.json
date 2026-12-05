@@ -1,59 +1,194 @@
 {
-  "updatedAt": "2026-12-05T07:57:40.406020+00:00",
+  "updatedAt": "2026-12-05T17:16:12.591857+00:00",
   "articles": [
     {
-      "title": "Браун: Ламбьязе ещё на одну гонку останется соперником",
-      "url": "https://www.f1news.ru/news/f1-193347.html",
+      "title": "Линдблад: Старт с девятого места даёт хорошие шансы",
+      "url": "https://www.f1news.ru/news/f1-193366.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-05T07:12:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/userfiles/lambiase/193347.jpg"
-    },
-    {
-      "title": "13:25 МСК: Прямая трансляция свободных заездов",
-      "url": "https://www.f1news.ru/news/f1-119347.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T22:00:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/userfiles/119347-176.jpg"
-    },
-    {
-      "title": "Pirelli: Составы C4 и C5 – предпочтительный выбор на гонку",
-      "url": "https://www.f1news.ru/news/f1-193346.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T18:26:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/userfiles/pirelli/193346.jpg"
-    },
-    {
-      "title": "Вандорн провёл первую официальную сессию с 2018 года",
-      "url": "https://www.f1news.ru/news/f1-193345.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T17:27:00+00:00",
+      "publishedAt": "2026-12-05T17:12:00+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/crawford/193345.jpg"
+      "image": "https://c.f1news.ru/userfiles/lindblad/193366.jpg"
     },
     {
-      "title": "Шарль Леклер: Нужно добиться от машины большего",
-      "url": "https://www.f1news.ru/news/f1-193344.html",
+      "title": "Пиастри: Мы рассчитывали на более высокий результат",
+      "url": "https://www.f1news.ru/news/f1-193365.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-04T17:07:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/hamilton/193344.jpg"
-    },
-    {
-      "title": "Гасли и Стролл получили гоночные предупреждения",
-      "url": "https://www.f1news.ru/news/f1-193343.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T16:52:00+00:00",
+      "publishedAt": "2026-12-05T17:11:00+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/stroll/193343.jpg"
+      "image": "https://c.f1news.ru/userfiles/norris/193365.jpg"
+    },
+    {
+      "title": "Лоран Мекис: Айзек прогрессирует с каждой гонкой",
+      "url": "https://www.f1news.ru/news/f1-193364.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T16:51:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/mekies/193364.jpg"
+    },
+    {
+      "title": "Берман: Чисто проехать круг оказалось непросто",
+      "url": "https://www.f1news.ru/news/f1-193363.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T16:44:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bearman/193363.jpg"
+    },
+    {
+      "title": "Стюарды оштрафовали Haas на пять тысяч евро",
+      "url": "https://www.f1news.ru/news/f1-193362.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T16:38:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/max_verstappen/193362.jpg"
+    },
+    {
+      "title": "Хэмилтон: Квалификация напомнила мне времена в Mercedes",
+      "url": "https://www.f1news.ru/news/f1-193361.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T16:29:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/hamilton/193361.jpg"
+    },
+    {
+      "title": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko",
+      "url": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-05T16:22:31+00:00",
+      "category": "racing",
+      "image": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg"
+    },
+    {
+      "title": "Алонсо: Нам не хватило скорости, чтобы добиться большего",
+      "url": "https://www.f1news.ru/news/f1-193360.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T16:03:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/stroll/193360.jpg"
+    },
+    {
+      "title": "Фотогалерея: Гран При Абу-Даби, суббота",
+      "url": "https://www.f1news.ru/gallery/v/2026/gp/abudhabi/0512/",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T15:50:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/193353-1.jpg"
+    },
+    {
+      "title": "Хаджар: Я смог избавиться от лишних эмоций, и это помогло",
+      "url": "https://www.f1news.ru/news/f1-193358.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T15:48:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hadjar_1/193358.jpg"
+    },
+    {
+      "title": "Кими Антонелли: Я очень рад второму месту",
+      "url": "https://www.f1news.ru/news/f1-193357.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T15:38:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/antonelli/193357.jpg"
+    },
+    {
+      "title": "Гран При Абу-Даби: Первый поул Хаджара",
+      "url": "https://www.f1news.ru/Championship/2026/abudhabi/qual.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T15:17:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/184581-1.jpg"
+    },
+    {
+      "title": "F1 Abu Dhabi GP: Hadjar stuns with maiden pole ahead of Antonelli",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-05T15:15:00+00:00",
+      "category": "racing",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qgKJrBY/s6/isack-hadjar-red-bull-racing-2.jpg"
+    },
+    {
+      "title": "Ф2: Спринт в Абу-Даби неожиданно выиграл Беганович",
+      "url": "https://www.f1news.ru/news/autosport-193355.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T13:25:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/193355.png"
+    },
+    {
+      "title": "Хэмилтон критиковал Маска, Илон ответил",
+      "url": "https://www.f1news.ru/news/f1-193354.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T12:19:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hamilton/193354.jpg"
+    },
+    {
+      "title": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-05T11:39:23+00:00",
+      "category": "racing",
+      "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJRE2/s6/lando-norris-mclaren.jpg"
+    },
+    {
+      "title": "Ландо Норрис лидирует в третьей тренировке",
+      "url": "https://www.f1news.ru/Championship/2026/abudhabi/saturday-free.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T11:34:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/184580.jpg"
+    },
+    {
+      "title": "WEC: Новый гипкеркар Ferrari получил название",
+      "url": "https://www.f1news.ru/news/autosport-193351.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T11:12:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/ferrari/193351.jpg"
+    },
+    {
+      "title": "Четыре команды нарушили правило комендантского часа",
+      "url": "https://www.f1news.ru/news/f1-193350.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-05T10:05:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/astonmartin/193350.jpg"
+    },
+    {
+      "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
+      "url": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-05T09:11:00+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qgPO4OY/s6/frederic-vasseur-ferrari-lewis-2.jpg"
+    },
+    {
+      "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
+      "url": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-05T08:13:28+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg"
     },
     {
       "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
@@ -63,141 +198,6 @@
       "publishedAt": "2026-12-04T16:46:36+00:00",
       "category": "racing",
       "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg"
-    },
-    {
-      "title": "Лиам Лоусон: Проблемы лучше решать в пятницу",
-      "url": "https://www.f1news.ru/news/f1-193342.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T16:34:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/lindblad/193342.jpg"
-    },
-    {
-      "title": "Нико Хюлкенберг: День прошёл спокойно и без проблем",
-      "url": "https://www.f1news.ru/news/f1-193341.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T16:33:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bortoleto/193341.jpg"
-    },
-    {
-      "title": "Карлос Сайнс: Вряд ли мы будем претендовать на очки",
-      "url": "https://www.f1news.ru/news/f1-193340.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T16:29:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/albon_1/193340.jpg"
-    },
-    {
-      "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
-      "url": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-04T16:16:24+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg"
-    },
-    {
-      "title": "Пьер Гасли: Борьба будет напряжённой",
-      "url": "https://www.f1news.ru/news/f1-193339.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T16:08:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/gasly/193339.jpg"
-    },
-    {
-      "title": "Расселл: Не думаю, что мы сможем бороться за поул",
-      "url": "https://www.f1news.ru/news/f1-193338.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T15:44:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/russell/193338.jpg"
-    },
-    {
-      "title": "Айо Комацу: Нам нужно ещё поработать",
-      "url": "https://www.f1news.ru/news/f1-193337.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T15:28:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bearman/193337.jpg"
-    },
-    {
-      "title": "Оскар Пиастри: Момент был довольно опасный",
-      "url": "https://www.f1news.ru/news/f1-193336.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T15:04:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/piastri/193336.jpg"
-    },
-    {
-      "title": "Айзек Хаджар: McLaren быстры, но у нас хороший темп",
-      "url": "https://www.f1news.ru/news/f1-193335.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T14:44:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/hadjar_1/193335.jpg"
-    },
-    {
-      "title": "Фотогалерея: Гран При Абу-Даби, пятница",
-      "url": "https://www.f1news.ru/gallery/v/2026/gp/abudhabi/0412/",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T14:15:00+00:00",
-      "category": "racing",
-      "image": ""
-    },
-    {
-      "title": "Ландо Норрис лидирует во второй тренировке",
-      "url": "https://www.f1news.ru/Championship/2026/abudhabi/friday-free.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-04T14:07:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/184579.jpg"
-    },
-    {
-      "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
-      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-04T14:06:20+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren.jpg"
-    },
-    {
-      "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
-      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-04T10:38:24+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg"
-    },
-    {
-      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
-      "url": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-04T09:40:16+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg"
-    },
-    {
-      "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
-      "url": "https://www.autosport.com/f1/news/why-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880218/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-03T16:34:27+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/0R7B3yA2/s6/lando-norris-mclaren-2.jpg"
     }
   ]
 }
