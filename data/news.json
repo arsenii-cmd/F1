@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-06T22:49:04.152828+00:00",
+  "updatedAt": "2026-12-07T08:27:38.235893+00:00",
   "articles": [
+    {
+      "title": "Аюму Иваса перейдёт из Honda в Toyota",
+      "url": "https://www.f1news.ru/news/autosport-193409.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-07T08:05:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193409.jpg"
+    },
+    {
+      "title": "Вассёр оценивает сезон на семь баллов из десяти",
+      "url": "https://www.f1news.ru/news/f1-193408.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-07T07:37:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vasseur/193408.jpg"
+    },
+    {
+      "title": "DHL Fastest Pit Stop Award: Лучший пит-стоп у Williams",
+      "url": "https://www.f1news.ru/news/f1-193407.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-07T06:14:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193407.jpg"
+    },
     {
       "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
       "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -135,33 +162,6 @@
       "publishedAt": "2026-12-06T16:52:00+00:00",
       "category": "tech",
       "image": "https://c.f1news.ru/userfiles/pirelli/193397.jpg"
-    },
-    {
-      "title": "Гран При Абу-Даби: Порядок смены шин на дистанции",
-      "url": "https://www.f1news.ru/Championship/2026/abudhabi/tyres.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-06T16:52:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/184585.jpg"
-    },
-    {
-      "title": "Карлос Сайнс: Для меня новый сезон начнётся во вторник",
-      "url": "https://www.f1news.ru/news/f1-193396.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-06T16:34:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/sainz-junior/193396.jpg"
-    },
-    {
-      "title": "Айо Комацу: Какая гонка, какой сезон!",
-      "url": "https://www.f1news.ru/news/f1-193395.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-06T16:28:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/userfiles/bearman/193395.jpg"
     },
     {
       "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
