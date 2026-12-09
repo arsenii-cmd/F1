@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-08T15:37:18.420977+00:00",
+  "updatedAt": "2026-12-09T01:54:41.201597+00:00",
   "articles": [
+    {
+      "title": "В McLaren подали апелляцию на решение стюардов",
+      "url": "https://www.f1news.ru/news/f1-193468.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T20:35:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/norris/193468.jpg"
+    },
+    {
+      "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
+      "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-08T20:18:25+00:00",
+      "category": "racing",
+      "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg"
+    },
+    {
+      "title": "Стролл: Чем больше времени проводишь за рулём, тем лучше",
+      "url": "https://www.f1news.ru/news/f1-193467.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T18:39:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/crawford/193467.jpg"
+    },
+    {
+      "title": "Хэмилтон: Привилегии не могут оправдывать молчание",
+      "url": "https://www.f1news.ru/news/f1-193466.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T18:18:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hamilton/192470.jpg"
+    },
+    {
+      "title": "Лиам Лоусон выступит в Гонке чемпионов",
+      "url": "https://www.f1news.ru/news/f1-193465.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T18:02:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/lawson_1/193465.jpg"
+    },
+    {
+      "title": "Линдблад: Шины 2027 года немного другие",
+      "url": "https://www.f1news.ru/news/f1-193464.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T17:46:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/lindblad/193464.jpg"
+    },
+    {
+      "title": "Хаджар: Мы хорошо поработали и достойно завершили сезон",
+      "url": "https://www.f1news.ru/news/f1-193463.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T17:44:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hadjar_1/193463.jpg"
+    },
+    {
+      "title": "Проблемы с двигателем помешали Ferrari на тестах",
+      "url": "https://www.f1news.ru/news/f1-193462.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T17:20:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/hamilton/193462.jpg"
+    },
+    {
+      "title": "Гуаньюй Чжоу: Приятно вновь вернуться за руль",
+      "url": "https://www.f1news.ru/news/f1-193461.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T17:20:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/zhou/193461.jpg"
+    },
+    {
+      "title": "Симоне Берра из Pirelli уйдет в отставку",
+      "url": "https://www.f1news.ru/news/f1-193460.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T16:59:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/pirelli/193460.jpg"
+    },
+    {
+      "title": "Рафаэль Камара: С утра мы потеряли время на трассе",
+      "url": "https://www.f1news.ru/news/f1-193459.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T16:45:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/camara_1/193459.jpg"
+    },
+    {
+      "title": "Норрис: Мы смогли понять, как ведут себя шины 2027 года",
+      "url": "https://www.f1news.ru/news/f1-193458.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T16:14:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/norris/193458.jpg"
+    },
+    {
+      "title": "Бортолето: Позитивный и продуктивный день",
+      "url": "https://www.f1news.ru/news/f1-193457.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T15:54:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bortoleto/193457.jpg"
+    },
+    {
+      "title": "Кими Антонелли: Я в последний раз пилотировал W17",
+      "url": "https://www.f1news.ru/news/f1-193446.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-08T15:41:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/antonelli/193446.jpg"
+    },
     {
       "title": "Колапинто: Я проехал почти две дистанции гонки",
       "url": "https://www.f1news.ru/news/f1-193445.html",
@@ -38,15 +164,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/68Vw1Ax2/s6/isack-hadjar-red-bull-racing-2.jpg"
     },
     {
-      "title": "Хаджар показал лучшее время на тестах в Абу-Даби",
-      "url": "https://www.f1news.ru/news/f1-193443.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T14:20:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193443.jpg"
-    },
-    {
       "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
       "url": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -56,15 +173,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg"
     },
     {
-      "title": "Команды и FIA примут участие в марафоне",
-      "url": "https://www.f1news.ru/news/f1-193442.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T13:26:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193442.jpg"
-    },
-    {
       "title": "F1 75 to be replicated with Milan season launch event for 2027",
       "url": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -72,15 +180,6 @@
       "publishedAt": "2026-12-08T13:05:22+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/0k7WEPA0/s6/f1-75-show-2.jpg"
-    },
-    {
-      "title": "Антонелли заплатит более миллиона евро за суперлицензию",
-      "url": "https://www.f1news.ru/news/f1-193441.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T12:47:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193441.jpg"
     },
     {
       "title": "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
@@ -99,105 +198,6 @@
       "publishedAt": "2026-12-08T11:26:51+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/24QGeR4Y/s6/dries-van-langendonck-rodin-mo-2.jpg"
-    },
-    {
-      "title": "В McLaren объявили участников молодёжной программы",
-      "url": "https://www.f1news.ru/news/f1-193439.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T11:16:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bravi/193439.jpg"
-    },
-    {
-      "title": "Оскар Пиастри лидирует по итогам утренней сессии тестов",
-      "url": "https://www.f1news.ru/news/f1-193440.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T11:08:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193440.jpg"
-    },
-    {
-      "title": "Названа дата продажи билетов на презентацию сезона",
-      "url": "https://www.f1news.ru/news/f1-193438.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T10:20:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/domenicali/193438.jpg"
-    },
-    {
-      "title": "Ф2: Рафаэль Виллагомес продолжит выступать за VAR",
-      "url": "https://www.f1news.ru/news/autosport-193437.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T09:47:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193437.jpg"
-    },
-    {
-      "title": "Чемпион SuperFormula дебютирует в Формуле 2",
-      "url": "https://www.f1news.ru/news/autosport-193436.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T09:35:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/haasf1team/193436.jpg"
-    },
-    {
-      "title": "Комиксы Williams и Marvel – приз Конкурса прогнозов",
-      "url": "https://www.f1news.ru/news/f1-193435.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T09:10:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193435.jpg"
-    },
-    {
-      "title": "Макс Ферстаппен подарил шлем Джанпьеро Ламбьязе",
-      "url": "https://www.f1news.ru/news/f1-193434.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T08:39:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/lambiase/193434.jpg"
-    },
-    {
-      "title": "У Ferrari проблемы с машиной в начале тестов",
-      "url": "https://www.f1news.ru/news/f1-193432.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T07:56:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/leclerc/193432.jpg"
-    },
-    {
-      "title": "В Абу-Даби начались тесты",
-      "url": "https://www.f1news.ru/news/f1-193431.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-08T07:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193431.jpg"
-    },
-    {
-      "title": "Мартин Брандл об итогах Гран При Абу-Даби",
-      "url": "https://www.f1news.ru/news/f1-193430.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-07T20:00:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/userfiles/brundle/193430.jpg"
-    },
-    {
-      "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
-      "url": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-07T15:00:47+00:00",
-      "category": "tech",
-      "image": "https://cdn-1.motorsport.com/images/amp/6O7zVXX6/s6/nico-hulkenberg-audi-f1-team-2.jpg"
     }
   ]
 }
