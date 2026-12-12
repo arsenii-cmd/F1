@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-11T05:56:49.310413+00:00",
+  "updatedAt": "2026-12-12T01:36:06.303329+00:00",
   "articles": [
+    {
+      "title": "Херта: Предложение Cadillac не показалось привлекательным",
+      "url": "https://www.f1news.ru/news/f1-193508.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T16:56:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/herta/193508.jpg"
+    },
+    {
+      "title": "Решение по протесту McLaren ожидается в субботу",
+      "url": "https://www.f1news.ru/news/f1-193507.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T16:04:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/fia/193507.jpg"
+    },
+    {
+      "title": "Фотогалерея: Демо-заезды Mercedes в Куала-Лумпуре",
+      "url": "https://www.f1news.ru/gallery/v/2026/other/mercedes_malaysia/",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T15:25:00+00:00",
+      "category": "racing",
+      "image": ""
+    },
+    {
+      "title": "В Mercedes отпраздновали титулы гоночным шоу в Малайзии",
+      "url": "https://www.f1news.ru/news/f1-193504.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T15:10:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/antonelli/193504.jpg"
+    },
+    {
+      "title": "Алекс Элбон: Я старался быть лидером Williams",
+      "url": "https://www.f1news.ru/news/f1-193503.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T14:26:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/albon_1/193503.jpg"
+    },
+    {
+      "title": "Гуаньюй Чжоу будет ведущим FIA Awards 2026",
+      "url": "https://www.f1news.ru/news/f1-193502.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T13:38:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/zhou/193502.jpg"
+    },
+    {
+      "title": "В Audi подвели итоги сезона",
+      "url": "https://www.f1news.ru/news/f1-193501.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T12:12:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bortoleto/193501.jpg"
+    },
+    {
+      "title": "Жак Вильнёв о стратегическом просчёте Шарля Леклера",
+      "url": "https://www.f1news.ru/news/f1-193500.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T11:14:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hamilton/193500.jpg"
+    },
+    {
+      "title": "ORECA – поставщик двигателей для Формулы 2 и Формулы 3",
+      "url": "https://www.f1news.ru/news/autosport-193499.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T10:32:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/michel/193499.jpg"
+    },
+    {
+      "title": "Кристиан Даннер: Хаджару пока не хватает опыта",
+      "url": "https://www.f1news.ru/news/f1-193498.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T09:35:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hadjar_1/193498.jpg"
+    },
+    {
+      "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
+      "url": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-11T09:31:08+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg"
+    },
+    {
+      "title": "Владельцы UFC и WWE присматриваются к Формуле 1",
+      "url": "https://www.f1news.ru/news/f1-193497.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T09:31:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193497.jpg"
+    },
+    {
+      "title": "Прямая трансляция FIA Awards 2026 пройдёт 12 декабря",
+      "url": "https://www.f1news.ru/news/f1-193496.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T08:25:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/fia/193496.jpg"
+    },
+    {
+      "title": "Машина McLaren MCL41 ушла с молотка ещё до премьеры",
+      "url": "https://www.f1news.ru/news/f1-193495.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-11T07:35:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/mclaren/193495.jpg"
+    },
     {
       "title": "Джонатан Уитли – руководитель команды Aston Martin",
       "url": "https://www.f1news.ru/news/f1-193494.html",
@@ -38,42 +164,6 @@
       "image": "https://c.f1news.ru/userfiles/antonelli/193492.jpg"
     },
     {
-      "title": "Ф2: Тапонен показал лучшее время на тестах в Абу-Даби",
-      "url": "https://www.f1news.ru/news/autosport-193491.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T15:16:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193491.jpg"
-    },
-    {
-      "title": "Советник Антонелли официально присоединится к Mercedes",
-      "url": "https://www.f1news.ru/news/f1-193490.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T14:36:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193490.jpg"
-    },
-    {
-      "title": "Серхио Перес: Это мой последний контракт",
-      "url": "https://www.f1news.ru/news/f1-193489.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T14:15:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/perez/192339.jpg"
-    },
-    {
-      "title": "Рейтинг гонщиков по стоимости аварий",
-      "url": "https://www.f1news.ru/news/f1-193488.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T13:32:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193488.jpg"
-    },
-    {
       "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
       "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -81,15 +171,6 @@
       "publishedAt": "2026-12-10T13:00:02+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/0kZXkdy6/s6/sergio-perez-cadillac-racing-2.jpg"
-    },
-    {
-      "title": "Маркус Эриксон станет соперником Ферстаппена в Дайтоне",
-      "url": "https://www.f1news.ru/news/autosport-193485.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T12:27:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/ricciardo/164116.jpg"
     },
     {
       "title": "FIA WMSC approves F1's return to V8s in 2030",
@@ -101,42 +182,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/2GzGaxE0/s6/a-huge-fia-flag-flies-on-the-g-2.jpg"
     },
     {
-      "title": "Официально: Двигатели V8 вернутся в Формулу 1 в 2030-м",
-      "url": "https://www.f1news.ru/news/f1-193487.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T11:26:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/sulayem/193487-1.jpg"
-    },
-    {
-      "title": "McLaren и Mercedes обсуждают поставку моторов V8",
-      "url": "https://www.f1news.ru/news/f1-193486.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T10:46:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/alpinef1team/193486.jpg"
-    },
-    {
-      "title": "Кристина Маньяс: Карлос Сайнс – как инженер за рулем",
-      "url": "https://www.f1news.ru/news/f1-193484.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T10:10:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/williams/191780.jpg"
-    },
-    {
-      "title": "В Pirelli рассматривают уход из Формулы 1",
-      "url": "https://www.f1news.ru/news/f1-193483.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T09:21:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/pirelli/193483.jpg"
-    },
-    {
       "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
       "url": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -146,33 +191,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/2wlK8VVY/s6/charles-leclerc-ferrari-2.jpg"
     },
     {
-      "title": "Десятка самых высокооплачиваемых гонщиков 2026 года",
-      "url": "https://www.f1news.ru/news/f1-193482.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T08:40:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/hamilton/193482.jpg"
-    },
-    {
-      "title": "Протест McLaren рассмотрят уже завтра",
-      "url": "https://www.f1news.ru/news/f1-193481.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T08:01:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/fia/192786.jpg"
-    },
-    {
-      "title": "Фредерик Вассёр: Мы знаем, что нужно сделать иначе",
-      "url": "https://www.f1news.ru/news/f1-193480.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-10T07:40:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/vasseur/193480.jpg"
-    },
-    {
       "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
       "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -180,24 +198,6 @@
       "publishedAt": "2026-12-09T17:25:41+00:00",
       "category": "racing",
       "image": "https://cdn-1.motorsport.com/images/amp/YN7v5Qm6/s6/lando-norris-mclaren-2.jpg"
-    },
-    {
-      "title": "Ф2: Уго Угочукву быстрее всех в первый день тестов",
-      "url": "https://www.f1news.ru/news/autosport-193479.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-09T16:03:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193479.jpg"
-    },
-    {
-      "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
-      "url": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-09T10:06:58+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg"
     }
   ]
 }
