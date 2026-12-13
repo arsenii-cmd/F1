@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-12T19:45:55.193021+00:00",
+  "updatedAt": "2026-12-13T08:40:56.289471+00:00",
   "articles": [
+    {
+      "title": "У Кими Антонелли очень плотный график до конца декабря",
+      "url": "https://www.f1news.ru/news/f1-193521.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-13T08:21:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/antonelli/193521.jpg"
+    },
+    {
+      "title": "Култхарда расстраивает упрямство FIA и Формулы 1",
+      "url": "https://www.f1news.ru/news/f1-193520.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-13T06:44:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/coulthard/193520.jpg"
+    },
     {
       "title": "Сулайем: Наши чемпионы вдохновляют новые поколения",
       "url": "https://www.f1news.ru/news/f1-193519.html",
@@ -162,24 +180,6 @@
       "publishedAt": "2026-12-11T14:26:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/albon_1/193503.jpg"
-    },
-    {
-      "title": "Гуаньюй Чжоу будет ведущим FIA Awards 2026",
-      "url": "https://www.f1news.ru/news/f1-193502.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-11T13:38:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/zhou/193502.jpg"
-    },
-    {
-      "title": "В Audi подвели итоги сезона",
-      "url": "https://www.f1news.ru/news/f1-193501.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-11T12:12:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bortoleto/193501.jpg"
     },
     {
       "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
