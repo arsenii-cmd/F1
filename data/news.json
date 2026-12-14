@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-14T03:49:52.800095+00:00",
+  "updatedAt": "2026-12-14T21:02:44.097558+00:00",
   "articles": [
+    {
+      "title": "В Mercedes поблагодарили Вассёра за соперничество",
+      "url": "https://www.f1news.ru/news/f1-193543.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T17:32:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vasseur/193543.jpg"
+    },
+    {
+      "title": "Открытое письмо Зака Брауна болельщикам McLaren",
+      "url": "https://www.f1news.ru/news/f1-193542.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T17:16:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/brown/193542.jpg"
+    },
+    {
+      "title": "В Маранелло обсудили будущее команды после ухода Вассёра",
+      "url": "https://www.f1news.ru/news/f1-193541.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T16:10:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/ferrari/193541.jpg"
+    },
+    {
+      "title": "В Ferrari интересуются Стеллой и не обращались к Хорнеру",
+      "url": "https://www.f1news.ru/news/f1-193540.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T15:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/stella/193540.jpg"
+    },
+    {
+      "title": "Штайнер советует Расселлу присмотреться к Aston Martin",
+      "url": "https://www.f1news.ru/news/f1-193539.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T14:11:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/steiner/193539.jpg"
+    },
+    {
+      "title": "В Honda не ждут быстрого прогресса в 2027 году",
+      "url": "https://www.f1news.ru/tech/193537.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T13:03:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/astonmartin/193537.jpg"
+    },
+    {
+      "title": "Экклстоун: Увольнение Вассёра было вопросом времени",
+      "url": "https://www.f1news.ru/news/f1-193536.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T12:23:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/ecclestone/193536.jpg"
+    },
+    {
+      "title": "В Ryanair пошутили над Ferrari после отставки Вассёра",
+      "url": "https://www.f1news.ru/news/f1-193535.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T11:58:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vasseur/193535.jpg"
+    },
+    {
+      "title": "Президент Ferrari обратился к сотрудникам команды",
+      "url": "https://www.f1news.ru/news/f1-193534.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T11:14:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/elkann/193534.jpg"
+    },
+    {
+      "title": "Названы четыре кандидата на место руководителя Ferrari",
+      "url": "https://www.f1news.ru/news/f1-193533.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T10:41:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/horner/193533.jpg"
+    },
+    {
+      "title": "Фредерик Вассёр оставил пост руководителя команды Ferrari",
+      "url": "https://www.f1news.ru/news/f1-193532.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T09:30:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vasseur/193532-1.jpg"
+    },
+    {
+      "title": "Vasseur resigns as Ferrari F1 team principal",
+      "url": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-14T09:26:22+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg"
+    },
+    {
+      "title": "Итоги сезона: Cadillac Formula 1 Team",
+      "url": "https://www.f1news.ru/news/f1-193509.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T09:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/cadillacf1/193509.jpg"
+    },
+    {
+      "title": "Германия может остаться без прямых трансляций Формулы 1",
+      "url": "https://www.f1news.ru/news/f1-193531.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T08:51:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193531.jpg"
+    },
+    {
+      "title": "В Aston Martin расторгли контракт с военным спонсором",
+      "url": "https://www.f1news.ru/news/f1-193530.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-14T08:26:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/astonmartin/193530.jpg"
+    },
+    {
+      "title": "Antonelli’s record-breaking F1 campaign in numbers",
+      "url": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-14T08:11:25+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg"
+    },
     {
       "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
       "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -38,51 +182,6 @@
       "image": "https://c.f1news.ru/userfiles/russell/193528.jpg"
     },
     {
-      "title": "Карун Чандхок: Red Bull будет не хватать Джанпьеро Ламбьязе",
-      "url": "https://www.f1news.ru/news/f1-193527.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-13T14:30:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/lambiase/193527.jpg"
-    },
-    {
-      "title": "Гонщики Формулы E в восторге от машин поколения GEN4",
-      "url": "https://www.f1news.ru/news/autosport-193526.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-13T13:08:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/193526.jpg"
-    },
-    {
-      "title": "Беат Цендер стал экспертом телеканала SRF",
-      "url": "https://www.f1news.ru/news/f1-193524.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-13T11:26:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/zehnder/193524.jpg"
-    },
-    {
-      "title": "Эмерсон Фиттипальди, Чэпмэн, Lotus – славное сочетание!",
-      "url": "https://www.f1news.ru/news/f1-193523.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-13T10:54:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/fittipaldi/193523.jpg"
-    },
-    {
-      "title": "Специалист по Дакару верит в потенциал Алонсо, но…",
-      "url": "https://www.f1news.ru/news/autosport-193522.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-13T09:47:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/alonso/193522.jpg"
-    },
-    {
       "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
       "url": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -92,42 +191,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg"
     },
     {
-      "title": "У Кими Антонелли очень плотный график до конца декабря",
-      "url": "https://www.f1news.ru/news/f1-193521.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-13T08:21:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193521.jpg"
-    },
-    {
-      "title": "Култхарда расстраивает упрямство FIA и Формулы 1",
-      "url": "https://www.f1news.ru/news/f1-193520.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-13T06:44:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/coulthard/193520.jpg"
-    },
-    {
-      "title": "Сулайем: Наши чемпионы вдохновляют новые поколения",
-      "url": "https://www.f1news.ru/news/f1-193519.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-12T18:50:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/sulayem/193519.jpg"
-    },
-    {
-      "title": "Кими Антонелли: Это был невероятный год!",
-      "url": "https://www.f1news.ru/news/f1-193518.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-12T17:32:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193518.jpg"
-    },
-    {
       "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
       "url": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -135,69 +198,6 @@
       "publishedAt": "2026-12-12T17:04:09+00:00",
       "category": "racing",
       "image": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg"
-    },
-    {
-      "title": "В Шанхае состоялась гала-церемония FIA",
-      "url": "https://www.f1news.ru/news/f1-193517.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-12T16:20:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/fia/193517.jpg"
-    },
-    {
-      "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
-      "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-12T14:00:02+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/YMdpo5K2/s6/fernando-alonso-aston-martin-f-3.jpg"
-    },
-    {
-      "title": "Кими Антонелли вручил кубки чемпионам мира по картингу",
-      "url": "https://www.f1news.ru/news/autosport-193516.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-12T14:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193516.jpg"
-    },
-    {
-      "title": "Заявление McLaren Racing",
-      "url": "https://www.f1news.ru/news/f1-193515.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-12T12:36:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mclaren/193515.jpg"
-    },
-    {
-      "title": "Протест McLaren отклонён",
-      "url": "https://www.f1news.ru/news/f1-193514.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-12T11:51:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mclaren/193514.jpg"
-    },
-    {
-      "title": "McLaren questions consistency in response to rejected right of review",
-      "url": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-12T11:40:02+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg"
-    },
-    {
-      "title": "Петерсен: Работать с Максом Ферстаппеном было здорово!",
-      "url": "https://www.f1news.ru/news/autosport-193513.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-12T09:32:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/max_verstappen/193513.jpg"
     }
   ]
 }
