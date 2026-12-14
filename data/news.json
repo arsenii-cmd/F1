@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-13T08:40:56.289471+00:00",
+  "updatedAt": "2026-12-14T03:49:52.800095+00:00",
   "articles": [
+    {
+      "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
+      "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-13T19:33:21+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg"
+    },
+    {
+      "title": "The story behind F1's world championship trophy",
+      "url": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-13T16:00:03+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg"
+    },
+    {
+      "title": "F1ЛОС’офия: Maserati – кино не про гонки, но они там есть",
+      "url": "https://www.f1news.ru/columns/f1lossof/193525.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-13T16:00:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/193525.jpg"
+    },
+    {
+      "title": "Расселл признал, что его вдохновляют слова Ники Лауды",
+      "url": "https://www.f1news.ru/news/f1-193528.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-13T15:25:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/russell/193528.jpg"
+    },
+    {
+      "title": "Карун Чандхок: Red Bull будет не хватать Джанпьеро Ламбьязе",
+      "url": "https://www.f1news.ru/news/f1-193527.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-13T14:30:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/lambiase/193527.jpg"
+    },
+    {
+      "title": "Гонщики Формулы E в восторге от машин поколения GEN4",
+      "url": "https://www.f1news.ru/news/autosport-193526.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-13T13:08:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/193526.jpg"
+    },
+    {
+      "title": "Беат Цендер стал экспертом телеканала SRF",
+      "url": "https://www.f1news.ru/news/f1-193524.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-13T11:26:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/zehnder/193524.jpg"
+    },
+    {
+      "title": "Эмерсон Фиттипальди, Чэпмэн, Lotus – славное сочетание!",
+      "url": "https://www.f1news.ru/news/f1-193523.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-13T10:54:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/fittipaldi/193523.jpg"
+    },
+    {
+      "title": "Специалист по Дакару верит в потенциал Алонсо, но…",
+      "url": "https://www.f1news.ru/news/autosport-193522.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-13T09:47:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/alonso/193522.jpg"
+    },
+    {
+      "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
+      "url": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-13T09:15:24+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg"
+    },
     {
       "title": "У Кими Антонелли очень плотный график до конца декабря",
       "url": "https://www.f1news.ru/news/f1-193521.html",
@@ -108,96 +198,6 @@
       "publishedAt": "2026-12-12T09:32:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/max_verstappen/193513.jpg"
-    },
-    {
-      "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
-      "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-12T09:03:53+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBVjd4nY/s6/lando-norris-mclaren-2.jpg"
-    },
-    {
-      "title": "Кими Антонелли стал послом программы FIA Global Kart",
-      "url": "https://www.f1news.ru/news/autosport-193512.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-12T08:30:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193512.jpg"
-    },
-    {
-      "title": "На MadRing проведут конкурс проектов кубка для Гран При",
-      "url": "https://www.f1news.ru/news/f1-193511.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-12T06:32:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/userfiles/193511.jpg"
-    },
-    {
-      "title": "Херта: Предложение Cadillac не показалось привлекательным",
-      "url": "https://www.f1news.ru/news/f1-193508.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-11T16:56:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/herta/193508.jpg"
-    },
-    {
-      "title": "Решение по протесту McLaren ожидается в субботу",
-      "url": "https://www.f1news.ru/news/f1-193507.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-11T16:04:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/fia/193507.jpg"
-    },
-    {
-      "title": "Фотогалерея: Демо-заезды Mercedes в Куала-Лумпуре",
-      "url": "https://www.f1news.ru/gallery/v/2026/other/mercedes_malaysia/",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-11T15:25:00+00:00",
-      "category": "racing",
-      "image": ""
-    },
-    {
-      "title": "В Mercedes отпраздновали титулы гоночным шоу в Малайзии",
-      "url": "https://www.f1news.ru/news/f1-193504.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-11T15:10:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193504.jpg"
-    },
-    {
-      "title": "Алекс Элбон: Я старался быть лидером Williams",
-      "url": "https://www.f1news.ru/news/f1-193503.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-11T14:26:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/albon_1/193503.jpg"
-    },
-    {
-      "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
-      "url": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-11T09:31:08+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg"
-    },
-    {
-      "title": "Aston Martin confirms Wheatley as new F1 team principal",
-      "url": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-10T16:31:49+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg"
     }
   ]
 }
