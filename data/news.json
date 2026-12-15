@@ -1,104 +1,194 @@
 {
-  "updatedAt": "2026-12-14T21:02:44.097558+00:00",
+  "updatedAt": "2026-12-15T19:37:31.843513+00:00",
   "articles": [
     {
-      "title": "В Mercedes поблагодарили Вассёра за соперничество",
-      "url": "https://www.f1news.ru/news/f1-193543.html",
+      "title": "Александр Абхазава дебютирует в Формуле 3",
+      "url": "https://www.f1news.ru/news/autosport-193561.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-14T17:32:00+00:00",
+      "publishedAt": "2026-12-15T17:31:00+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/vasseur/193543.jpg"
+      "image": "https://c.f1news.ru/userfiles/193561.jpg"
     },
     {
-      "title": "Открытое письмо Зака Брауна болельщикам McLaren",
-      "url": "https://www.f1news.ru/news/f1-193542.html",
+      "title": "В McLaren подтвердили начало работы Ламбьязе в команде",
+      "url": "https://www.f1news.ru/news/f1-193560.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-14T17:16:00+00:00",
+      "publishedAt": "2026-12-15T17:14:00+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/brown/193542.jpg"
+      "image": "https://c.f1news.ru/userfiles/lambiase/193560.jpg"
     },
     {
-      "title": "В Маранелло обсудили будущее команды после ухода Вассёра",
-      "url": "https://www.f1news.ru/news/f1-193541.html",
+      "title": "Шарль Леклер: Спасибо, Фред!",
+      "url": "https://www.f1news.ru/news/f1-193559.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-14T16:10:00+00:00",
+      "publishedAt": "2026-12-15T17:01:00+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/ferrari/193541.jpg"
+      "image": "https://c.f1news.ru/userfiles/vasseur/193559.jpg"
     },
     {
-      "title": "В Ferrari интересуются Стеллой и не обращались к Хорнеру",
-      "url": "https://www.f1news.ru/news/f1-193540.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-14T15:00:00+00:00",
+      "title": "Ferrari drivers react to Vasseur's exit",
+      "url": "https://www.autosport.com/f1/news/ferrari-drivers-react-to-vasseur-exit/10883030/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-15T16:59:28+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/stella/193540.jpg"
+      "image": "https://cdn-1.motorsport.com/images/amp/27NojvR0/s6/charles-leclerc-ferrari-lewis--2.jpg"
     },
     {
-      "title": "Штайнер советует Расселлу присмотреться к Aston Martin",
-      "url": "https://www.f1news.ru/news/f1-193539.html",
+      "title": "Пэт Симондс и Марк Хайнс ушли из Cadillac",
+      "url": "https://www.f1news.ru/news/f1-193558.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-14T14:11:00+00:00",
+      "publishedAt": "2026-12-15T16:47:00+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/steiner/193539.jpg"
+      "image": "https://c.f1news.ru/userfiles/symonds/193558.jpg"
     },
     {
-      "title": "В Honda не ждут быстрого прогресса в 2027 году",
-      "url": "https://www.f1news.ru/tech/193537.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-14T13:03:00+00:00",
+      "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
+      "url": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-15T16:42:19+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/astonmartin/193537.jpg"
+      "image": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg"
     },
     {
-      "title": "Экклстоун: Увольнение Вассёра было вопросом времени",
-      "url": "https://www.f1news.ru/news/f1-193536.html",
+      "title": "В Red Bull объявили об изменениях в гоночной структуре",
+      "url": "https://www.f1news.ru/news/f1-193556.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-14T12:23:00+00:00",
+      "publishedAt": "2026-12-15T16:31:00+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/ecclestone/193536.jpg"
+      "image": "https://c.f1news.ru/userfiles/lambiase/193556.jpg"
     },
     {
-      "title": "В Ryanair пошутили над Ferrari после отставки Вассёра",
-      "url": "https://www.f1news.ru/news/f1-193535.html",
+      "title": "FIA опубликовала требования к постоянным стюардам",
+      "url": "https://www.f1news.ru/news/f1-193555.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-14T11:58:00+00:00",
+      "publishedAt": "2026-12-15T15:54:00+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/vasseur/193535.jpg"
+      "image": "https://c.f1news.ru/userfiles/fia/193555.jpg"
     },
     {
-      "title": "Президент Ferrari обратился к сотрудникам команды",
-      "url": "https://www.f1news.ru/news/f1-193534.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-14T11:14:00+00:00",
+      "title": "Williams to unveil F1 2027 livery on date of 50th anniversary",
+      "url": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-15T15:36:15+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/elkann/193534.jpg"
+      "image": "https://cdn-1.motorsport.com/images/amp/0R7BbxB2/s6/carlos-sainz-williams-2.jpg"
     },
     {
-      "title": "Названы четыре кандидата на место руководителя Ferrari",
-      "url": "https://www.f1news.ru/news/f1-193533.html",
+      "title": "В Williams назвали дату презентации раскраски FW50",
+      "url": "https://www.f1news.ru/news/f1-193554.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-14T10:41:00+00:00",
+      "publishedAt": "2026-12-15T15:20:00+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/horner/193533.jpg"
+      "image": "https://c.f1news.ru/userfiles/vowles/193554.jpg"
     },
     {
-      "title": "Фредерик Вассёр оставил пост руководителя команды Ferrari",
-      "url": "https://www.f1news.ru/news/f1-193532.html",
+      "title": "Льюис Хэмилтон прокомментировал отставку Вассёра",
+      "url": "https://www.f1news.ru/news/f1-193553.html",
       "source": "F1News",
       "language": "ru",
-      "publishedAt": "2026-12-14T09:30:00+00:00",
+      "publishedAt": "2026-12-15T14:37:00+00:00",
       "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/vasseur/193532-1.jpg"
+      "image": "https://c.f1news.ru/userfiles/hamilton/193553.jpg"
+    },
+    {
+      "title": "Wolff: Antonelli being F1 champion should aid Russell's \"mindset\" in 2027",
+      "url": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-15T14:13:12+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/0o5AVVDY/s6/george-russell-mercedes-andrea-2.jpg"
+    },
+    {
+      "title": "Зак Браун назвал Вассёра настоящим гонщиком",
+      "url": "https://www.f1news.ru/news/f1-193551.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-15T13:32:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/brown/193551.jpg"
+    },
+    {
+      "title": "Доменикали рассказал, как Liberty изменила Формулу 1",
+      "url": "https://www.f1news.ru/news/f1-193550.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-15T12:21:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/domenicali/193550.jpg"
+    },
+    {
+      "title": "When Wolff believed Antonelli would become F1 world champion: \"2018\"",
+      "url": "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-15T12:01:34+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-3.jpg"
+    },
+    {
+      "title": "Хорнер проигнорировал сообщение Брандла о Ferrari",
+      "url": "https://www.f1news.ru/news/f1-193549.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-15T11:43:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/horner/193549.jpg"
+    },
+    {
+      "title": "Ф3: Алекс Пауэлл продолжит выступать за Prema",
+      "url": "https://www.f1news.ru/news/autosport-193548.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-15T10:21:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193548.jpg"
+    },
+    {
+      "title": "Брандл: Причина отставки Вассёра – результаты команды",
+      "url": "https://www.f1news.ru/news/f1-193547.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-15T10:11:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vasseur/193547.jpg"
+    },
+    {
+      "title": "В Red Bull отложили запуск новой аэродинамической трубы",
+      "url": "https://www.f1news.ru/news/f1-193546.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-15T09:27:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/mekies/193546.jpg"
+    },
+    {
+      "title": "Итоги сезона: Aston Martin Aramco F1 Team",
+      "url": "https://www.f1news.ru/news/f1-193510.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-15T09:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193510.jpg"
+    },
+    {
+      "title": "Чандхок: В Ferrari должны учесть мнение Хэмилтона",
+      "url": "https://www.f1news.ru/news/f1-193545.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-15T08:53:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hamilton/193545.jpg"
     },
     {
       "title": "Vasseur resigns as Ferrari F1 team principal",
@@ -108,96 +198,6 @@
       "publishedAt": "2026-12-14T09:26:22+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg"
-    },
-    {
-      "title": "Итоги сезона: Cadillac Formula 1 Team",
-      "url": "https://www.f1news.ru/news/f1-193509.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-14T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/cadillacf1/193509.jpg"
-    },
-    {
-      "title": "Германия может остаться без прямых трансляций Формулы 1",
-      "url": "https://www.f1news.ru/news/f1-193531.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-14T08:51:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193531.jpg"
-    },
-    {
-      "title": "В Aston Martin расторгли контракт с военным спонсором",
-      "url": "https://www.f1news.ru/news/f1-193530.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-14T08:26:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/astonmartin/193530.jpg"
-    },
-    {
-      "title": "Antonelli’s record-breaking F1 campaign in numbers",
-      "url": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-14T08:11:25+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg"
-    },
-    {
-      "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
-      "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-13T19:33:21+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg"
-    },
-    {
-      "title": "The story behind F1's world championship trophy",
-      "url": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-13T16:00:03+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg"
-    },
-    {
-      "title": "F1ЛОС’офия: Maserati – кино не про гонки, но они там есть",
-      "url": "https://www.f1news.ru/columns/f1lossof/193525.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-13T16:00:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/userfiles/193525.jpg"
-    },
-    {
-      "title": "Расселл признал, что его вдохновляют слова Ники Лауды",
-      "url": "https://www.f1news.ru/news/f1-193528.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-13T15:25:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/russell/193528.jpg"
-    },
-    {
-      "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
-      "url": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-13T09:15:24+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg"
-    },
-    {
-      "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
-      "url": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-12T17:04:09+00:00",
-      "category": "racing",
-      "image": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg"
     }
   ]
 }
