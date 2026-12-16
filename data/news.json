@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-15T19:37:31.843513+00:00",
+  "updatedAt": "2026-12-16T09:13:05.635187+00:00",
   "articles": [
+    {
+      "title": "Итоги сезона: Atlassian Williams F1 Team",
+      "url": "https://www.f1news.ru/news/f1-193529.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-16T09:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/williams/193529.jpg"
+    },
+    {
+      "title": "Вильнёв: Льюис взял Ferrari под контроль, и начался хаос",
+      "url": "https://www.f1news.ru/news/f1-193565.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-16T08:34:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hamilton/193565.jpg"
+    },
+    {
+      "title": "Асаки: Honda может быть вынуждена уйти из Формулы 1",
+      "url": "https://www.f1news.ru/news/f1-193564.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-16T08:24:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/honda/193564.jpg"
+    },
+    {
+      "title": "Cadillac F1 overhaul continues as Hynes and Symonds leave",
+      "url": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-16T08:13:10+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg"
+    },
+    {
+      "title": "Массимо Ривола – главный кандидат на замену Вассёра",
+      "url": "https://www.f1news.ru/news/f1-193563.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-16T07:57:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vasseur/193563.jpg"
+    },
+    {
+      "title": "Цель Audi не изменилась – борьба за титул в 2030-м",
+      "url": "https://www.f1news.ru/news/f1-193562.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-16T07:17:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/binotto_1/193562.jpg"
+    },
     {
       "title": "Александр Абхазава дебютирует в Формуле 3",
       "url": "https://www.f1news.ru/news/autosport-193561.html",
@@ -144,60 +198,6 @@
       "publishedAt": "2026-12-15T11:43:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/horner/193549.jpg"
-    },
-    {
-      "title": "Ф3: Алекс Пауэлл продолжит выступать за Prema",
-      "url": "https://www.f1news.ru/news/autosport-193548.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-15T10:21:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193548.jpg"
-    },
-    {
-      "title": "Брандл: Причина отставки Вассёра – результаты команды",
-      "url": "https://www.f1news.ru/news/f1-193547.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-15T10:11:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/vasseur/193547.jpg"
-    },
-    {
-      "title": "В Red Bull отложили запуск новой аэродинамической трубы",
-      "url": "https://www.f1news.ru/news/f1-193546.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-15T09:27:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/mekies/193546.jpg"
-    },
-    {
-      "title": "Итоги сезона: Aston Martin Aramco F1 Team",
-      "url": "https://www.f1news.ru/news/f1-193510.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-15T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193510.jpg"
-    },
-    {
-      "title": "Чандхок: В Ferrari должны учесть мнение Хэмилтона",
-      "url": "https://www.f1news.ru/news/f1-193545.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-15T08:53:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/hamilton/193545.jpg"
-    },
-    {
-      "title": "Vasseur resigns as Ferrari F1 team principal",
-      "url": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-14T09:26:22+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg"
     }
   ]
 }
