@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-17T15:09:42.165238+00:00",
+  "updatedAt": "2026-12-17T20:36:47.519728+00:00",
   "articles": [
+    {
+      "title": "Ф3: В DAMS продлили контракт с Жераром Си",
+      "url": "https://www.f1news.ru/news/autosport-193595.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-17T17:24:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193595.jpg"
+    },
+    {
+      "title": "Red Bull Racing проведёт презентацию в Милане",
+      "url": "https://www.f1news.ru/news/f1-193594.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-17T17:12:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/redbullracing/193594.jpg"
+    },
+    {
+      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
+      "url": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-17T17:00:03+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg"
+    },
+    {
+      "title": "Релиз о контракте Цолова отозвали в последний момент",
+      "url": "https://www.f1news.ru/news/f1-193593.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-17T16:47:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/lawson_1/192615.webp"
+    },
+    {
+      "title": "В Renault выкупят долю Otro в Alpine, чтобы продать",
+      "url": "https://www.f1news.ru/news/f1-193592.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-17T15:09:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/alpinef1team/184018.jpg"
+    },
     {
       "title": "Ф3: Джин Накамура перешёл в Prema",
       "url": "https://www.f1news.ru/news/autosport-193589.html",
@@ -137,15 +182,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg"
     },
     {
-      "title": "Autosport Top 50 of 2026: #24 Arvid Lindblad",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-17T08:20:02+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/0rVP4JG0/s6/top-50-2026-dotcom24.jpg"
-    },
-    {
       "title": "Винья: Внешние советчики мне не нужны",
       "url": "https://www.f1news.ru/news/f1-193579.html",
       "source": "F1News",
@@ -162,42 +198,6 @@
       "publishedAt": "2026-12-17T07:24:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/sutil/109544.jpg"
-    },
-    {
-      "title": "Фернандо Алонсо провёл съёмочный день в Барселоне",
-      "url": "https://www.f1news.ru/news/f1-193580.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T06:44:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/alonso/193580.jpg"
-    },
-    {
-      "title": "Чемпион Формулы 2 продолжит карьеру в IndyCar",
-      "url": "https://www.f1news.ru/news/autosport-193576.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-16T16:56:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193576.jpg"
-    },
-    {
-      "title": "В FIA поддержат появление команды из Китая",
-      "url": "https://www.f1news.ru/news/f1-193574.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-16T16:12:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/sulayem/189067.jpg"
-    },
-    {
-      "title": "Ferrari SF-27 дебютирует на трассе 17 февраля",
-      "url": "https://www.f1news.ru/news/f1-193575.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-16T15:27:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/vigna/193575.jpg"
     }
   ]
 }
