@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-12-18T05:32:23.630854+00:00",
+  "updatedAt": "2026-12-18T15:04:33.191038+00:00",
   "articles": [
+    {
+      "title": "На Мадринге появятся три места для обгонов",
+      "url": "https://www.f1news.ru/news/f1-193607.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T14:15:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193607.jpg"
+    },
+    {
+      "title": "Тото Вольф: Вассёр – не политик, он человек автоспорта",
+      "url": "https://www.f1news.ru/news/f1-193605.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T13:19:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/wolff/193605.jpg"
+    },
+    {
+      "title": "В Чехии хотят сделать Брно запасной трассой для Формулы 1",
+      "url": "https://www.f1news.ru/news/f1-193603.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T12:01:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193603.jpg"
+    },
+    {
+      "title": "Боннингтон: Новый регламент помог Кими и Льюису",
+      "url": "https://www.f1news.ru/news/f1-193602.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T11:31:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/antonelli/190465.jpg"
+    },
+    {
+      "title": "Эмануэле Оливьери дебютирует в Ф3 при поддержке Audi",
+      "url": "https://www.f1news.ru/news/autosport-193601.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T10:41:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mcnish/193601.jpg"
+    },
+    {
+      "title": "Audi повысит степень сжатия двигателя для сезона-2027",
+      "url": "https://www.f1news.ru/news/f1-193600.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T10:09:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/binotto_1/193600.jpg"
+    },
+    {
+      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-18T09:20:57+00:00",
+      "category": "tech",
+      "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg"
+    },
+    {
+      "title": "Итоги сезона: TGR Haas F1",
+      "url": "https://www.f1news.ru/news/f1-193552.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T09:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/haasf1team/193552.jpg"
+    },
+    {
+      "title": "Лоусон объяснил, что помогло Racing Bulls в 2026-м",
+      "url": "https://www.f1news.ru/news/f1-193599.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T08:51:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/lawson_1/193599.jpg"
+    },
+    {
+      "title": "В Ferrari подтвердили уход Тоньиналли из команды",
+      "url": "https://www.f1news.ru/news/f1-193598.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T08:26:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/togninalli/193598.jpg"
+    },
+    {
+      "title": "Брандл: В Италии Ferrari – как религия",
+      "url": "https://www.f1news.ru/news/f1-193597.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T08:01:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/brundle/184601.jpg"
+    },
+    {
+      "title": "Расселл: Надеюсь, этот сезон останется худшим в карьере",
+      "url": "https://www.f1news.ru/news/f1-193596.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T07:39:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/russell/187708.webp"
+    },
     {
       "title": "Ф3: В DAMS продлили контракт с Жераром Си",
       "url": "https://www.f1news.ru/news/autosport-193595.html",
@@ -56,87 +164,6 @@
       "image": "https://c.f1news.ru/userfiles/193589.jpg"
     },
     {
-      "title": "Люк Браунинг останется резервным пилотом Williams",
-      "url": "https://www.f1news.ru/news/f1-193590.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T14:08:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/williams/193590.jpg"
-    },
-    {
-      "title": "Новая машина Ferrari прошла краш-тесты FIA",
-      "url": "https://www.f1news.ru/news/f1-193588.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T13:50:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/ferrari/191236.jpg"
-    },
-    {
-      "title": "Вассёр опубликовал первое сообщение после ухода из Ferrari",
-      "url": "https://www.f1news.ru/news/f1-193586.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T12:21:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/vasseur/193586.jpg"
-    },
-    {
-      "title": "Раскрыты технические особенности новой Ferrari SF-27",
-      "url": "https://www.f1news.ru/tech/193585.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T12:03:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/ferrari/193585.jpg"
-    },
-    {
-      "title": "Главный гоночный инженер Ferrari ушёл в отставку",
-      "url": "https://www.f1news.ru/news/f1-193584.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T11:26:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/togninalli/193584.jpg"
-    },
-    {
-      "title": "Слейтер и Фельбермайр останутся в программе Audi",
-      "url": "https://www.f1news.ru/news/f1-193583.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T10:44:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mcnish/193583.jpg"
-    },
-    {
-      "title": "Ф3: Нандхавуд Бхиромбхакди продолжит выступать за DAMS",
-      "url": "https://www.f1news.ru/news/autosport-193582.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T10:08:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193582.jpg"
-    },
-    {
-      "title": "Компании владельца Cadillac больше не под следствием",
-      "url": "https://www.f1news.ru/news/f1-193581.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T09:51:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/towriss/193581.jpg"
-    },
-    {
-      "title": "Итоги сезона: Audi Revolut F1 Team",
-      "url": "https://www.f1news.ru/news/f1-193538.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/audi/193538.jpg"
-    },
-    {
       "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
       "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -171,33 +198,6 @@
       "publishedAt": "2026-12-17T08:22:21+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/0arE4Aw2/s6/top-50-2026-dotcom29.jpg"
-    },
-    {
-      "title": "Autosport Top 50 of 2026: #25 Ollie Bearman",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-17T08:20:12+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg"
-    },
-    {
-      "title": "Винья: Внешние советчики мне не нужны",
-      "url": "https://www.f1news.ru/news/f1-193579.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T08:02:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/vigna/193579.jpg"
-    },
-    {
-      "title": "Адриан Сутил предстал перед судом",
-      "url": "https://www.f1news.ru/news/f1-193578.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T07:24:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/sutil/109544.jpg"
     }
   ]
 }
