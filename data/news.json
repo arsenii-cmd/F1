@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-18T15:04:33.191038+00:00",
+  "updatedAt": "2026-12-18T20:35:22.617904+00:00",
   "articles": [
+    {
+      "title": "Увольнение Тоньиналли из Ferrari не связано с Хэмилтоном",
+      "url": "https://www.f1news.ru/news/f1-193609.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T16:30:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hamilton/193609.jpg"
+    },
+    {
+      "title": "Боно: Кими очень точно описывает, что чувствует за рулём",
+      "url": "https://www.f1news.ru/news/f1-193604.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T16:12:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/antonelli/186595.jpg"
+    },
+    {
+      "title": "Штайнер: Колетта и Ривола имеют равные шансы",
+      "url": "https://www.f1news.ru/news/f1-193608.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-18T15:04:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/steiner/183500.jpg"
+    },
     {
       "title": "На Мадринге появятся три места для обгонов",
       "url": "https://www.f1news.ru/news/f1-193607.html",
@@ -135,33 +162,6 @@
       "publishedAt": "2026-12-17T17:00:03+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg"
-    },
-    {
-      "title": "Релиз о контракте Цолова отозвали в последний момент",
-      "url": "https://www.f1news.ru/news/f1-193593.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T16:47:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/lawson_1/192615.webp"
-    },
-    {
-      "title": "В Renault выкупят долю Otro в Alpine, чтобы продать",
-      "url": "https://www.f1news.ru/news/f1-193592.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T15:09:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/alpinef1team/184018.jpg"
-    },
-    {
-      "title": "Ф3: Джин Накамура перешёл в Prema",
-      "url": "https://www.f1news.ru/news/autosport-193589.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T14:21:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193589.jpg"
     },
     {
       "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
