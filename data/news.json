@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-19T05:23:35.201918+00:00",
+  "updatedAt": "2026-12-19T14:16:29.506636+00:00",
   "articles": [
+    {
+      "title": "Ограничения аэродинамических тестов в начале 2027-го",
+      "url": "https://www.f1news.ru/tech/193618.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T13:04:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/193618.jpg"
+    },
+    {
+      "title": "Зак Браун готов поддержать Honda",
+      "url": "https://www.f1news.ru/news/f1-193613.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T12:22:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/brown/191441.jpg"
+    },
+    {
+      "title": "В Альберт-парке построили новый комплекс боксов",
+      "url": "https://www.f1news.ru/news/f1-193616.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T11:18:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193616.jpg"
+    },
+    {
+      "title": "Новое руководство Honda нацелено на победы",
+      "url": "https://www.f1news.ru/news/f1-193615.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T10:50:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/honda/193615.jpg"
+    },
+    {
+      "title": "Джордж Расселл поделился планами на каникулы",
+      "url": "https://www.f1news.ru/news/f1-193612.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T10:08:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/russell/193612.jpg"
+    },
+    {
+      "title": "В GM открыли завод по производству моторов для Ф1",
+      "url": "https://www.f1news.ru/news/f1-193614.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T09:46:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193614.jpg"
+    },
+    {
+      "title": "Итоги сезона: BWT Alpine F1 Team",
+      "url": "https://www.f1news.ru/news/f1-193557.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T09:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/alpinef1team/193557.jpg"
+    },
+    {
+      "title": "Раздел полномочий в Ferrari: Как это может работать?",
+      "url": "https://www.f1news.ru/news/f1-193611.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T08:30:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/ferrari/193611.jpg"
+    },
+    {
+      "title": "Cadillac opens factory for F1 2030 V8 engines",
+      "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-19T08:18:07+00:00",
+      "category": "tech",
+      "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg"
+    },
+    {
+      "title": "Эдди Ирвайн: От Ferrari всегда ждут большего",
+      "url": "https://www.f1news.ru/news/f1-193610.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T07:52:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/irvine/193610.jpg"
+    },
     {
       "title": "Увольнение Тоньиналли из Ferrari не связано с Хэмилтоном",
       "url": "https://www.f1news.ru/news/f1-193609.html",
@@ -65,24 +155,6 @@
       "image": "https://c.f1news.ru/userfiles/antonelli/190465.jpg"
     },
     {
-      "title": "Эмануэле Оливьери дебютирует в Ф3 при поддержке Audi",
-      "url": "https://www.f1news.ru/news/autosport-193601.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T10:41:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mcnish/193601.jpg"
-    },
-    {
-      "title": "Audi повысит степень сжатия двигателя для сезона-2027",
-      "url": "https://www.f1news.ru/news/f1-193600.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T10:09:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/binotto_1/193600.jpg"
-    },
-    {
       "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
       "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -90,69 +162,6 @@
       "publishedAt": "2026-12-18T09:20:57+00:00",
       "category": "tech",
       "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg"
-    },
-    {
-      "title": "Итоги сезона: TGR Haas F1",
-      "url": "https://www.f1news.ru/news/f1-193552.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/haasf1team/193552.jpg"
-    },
-    {
-      "title": "Лоусон объяснил, что помогло Racing Bulls в 2026-м",
-      "url": "https://www.f1news.ru/news/f1-193599.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T08:51:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/lawson_1/193599.jpg"
-    },
-    {
-      "title": "В Ferrari подтвердили уход Тоньиналли из команды",
-      "url": "https://www.f1news.ru/news/f1-193598.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T08:26:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/togninalli/193598.jpg"
-    },
-    {
-      "title": "Брандл: В Италии Ferrari – как религия",
-      "url": "https://www.f1news.ru/news/f1-193597.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T08:01:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/brundle/184601.jpg"
-    },
-    {
-      "title": "Расселл: Надеюсь, этот сезон останется худшим в карьере",
-      "url": "https://www.f1news.ru/news/f1-193596.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T07:39:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/russell/187708.webp"
-    },
-    {
-      "title": "Ф3: В DAMS продлили контракт с Жераром Си",
-      "url": "https://www.f1news.ru/news/autosport-193595.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T17:24:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193595.jpg"
-    },
-    {
-      "title": "Red Bull Racing проведёт презентацию в Милане",
-      "url": "https://www.f1news.ru/news/f1-193594.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-17T17:12:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/redbullracing/193594.jpg"
     },
     {
       "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
@@ -189,15 +198,6 @@
       "publishedAt": "2026-12-17T08:23:16+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/6zoDr4p0/s6/top-50-2026-dotcom31.jpg"
-    },
-    {
-      "title": "Autosport Top 50 of 2026: #29 Oscar Piastri",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-17T08:22:21+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/0arE4Aw2/s6/top-50-2026-dotcom29.jpg"
     }
   ]
 }
