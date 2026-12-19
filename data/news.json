@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-19T14:16:29.506636+00:00",
+  "updatedAt": "2026-12-19T19:51:53.653972+00:00",
   "articles": [
+    {
+      "title": "Росберг: Расселлу нужны один-два удачных уик-энда",
+      "url": "https://www.f1news.ru/news/f1-193620.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T16:44:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/russell/192792-1.webp"
+    },
+    {
+      "title": "Антонелли отпраздновал титул с болельщиками в Имоле",
+      "url": "https://www.f1news.ru/news/f1-193619.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T15:01:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/antonelli/193619.jpg"
+    },
+    {
+      "title": "Герхард Бергер не удивлен сменой руководства Ferrari",
+      "url": "https://www.f1news.ru/news/f1-193617.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-19T14:30:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/berger/193617.jpg"
+    },
     {
       "title": "Ограничения аэродинамических тестов в начале 2027-го",
       "url": "https://www.f1news.ru/tech/193618.shtml",
@@ -126,33 +153,6 @@
       "publishedAt": "2026-12-18T14:15:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/193607.jpg"
-    },
-    {
-      "title": "Тото Вольф: Вассёр – не политик, он человек автоспорта",
-      "url": "https://www.f1news.ru/news/f1-193605.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T13:19:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/wolff/193605.jpg"
-    },
-    {
-      "title": "В Чехии хотят сделать Брно запасной трассой для Формулы 1",
-      "url": "https://www.f1news.ru/news/f1-193603.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T12:01:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193603.jpg"
-    },
-    {
-      "title": "Боннингтон: Новый регламент помог Кими и Льюису",
-      "url": "https://www.f1news.ru/news/f1-193602.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T11:31:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/antonelli/190465.jpg"
     },
     {
       "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
