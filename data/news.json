@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-20T05:13:36.134762+00:00",
+  "updatedAt": "2026-12-20T14:37:26.875156+00:00",
   "articles": [
+    {
+      "title": "Доход FIA впервые превысит 10 миллионов евро",
+      "url": "https://www.f1news.ru/news/f1-193625.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-20T13:18:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/sulayem/189523.jpg"
+    },
+    {
+      "title": "F1 2027 pre-season testing: All dates, details and key information",
+      "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-20T13:00:03+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg"
+    },
+    {
+      "title": "Хорнер может возглавить Williams?",
+      "url": "https://www.f1news.ru/news/f1-193624.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-20T12:33:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vowles/192052.jpg"
+    },
+    {
+      "title": "Неожиданные сложности у этапа Формулы Е в Брэндс-Хэтч",
+      "url": "https://www.f1news.ru/news/autosport-193626.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-20T11:17:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193626.jpg"
+    },
+    {
+      "title": "Вольфф: Кими по-настоящему предан своему делу",
+      "url": "https://www.f1news.ru/news/f1-193623.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-20T10:07:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/antonelli/192268.jpg"
+    },
+    {
+      "title": "Итоги сезона: Visa Cash App Racing Bulls F1 Team",
+      "url": "https://www.f1news.ru/news/f1-193570.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-20T09:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/racingbulls/193570.jpg"
+    },
+    {
+      "title": "Эдди Ирвайн: Кими удивительно быстр в гонках",
+      "url": "https://www.f1news.ru/news/f1-193622.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-20T08:05:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/antonelli/193622.jpg"
+    },
+    {
+      "title": "Архив: Эрик Булье о проблемах Honda и Заке Брауне",
+      "url": "https://www.f1news.ru/interview/boullier/123499.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-20T06:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/boullier/123499.jpg"
+    },
     {
       "title": "Росберг: Расселлу нужны один-два удачных уик-энда",
       "url": "https://www.f1news.ru/news/f1-193620.html",
@@ -83,24 +155,6 @@
       "image": "https://c.f1news.ru/userfiles/193614.jpg"
     },
     {
-      "title": "Итоги сезона: BWT Alpine F1 Team",
-      "url": "https://www.f1news.ru/news/f1-193557.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/alpinef1team/193557.jpg"
-    },
-    {
-      "title": "Раздел полномочий в Ferrari: Как это может работать?",
-      "url": "https://www.f1news.ru/news/f1-193611.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T08:30:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/ferrari/193611.jpg"
-    },
-    {
       "title": "Cadillac opens factory for F1 2030 V8 engines",
       "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -108,51 +162,6 @@
       "publishedAt": "2026-12-19T08:18:07+00:00",
       "category": "tech",
       "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg"
-    },
-    {
-      "title": "Эдди Ирвайн: От Ferrari всегда ждут большего",
-      "url": "https://www.f1news.ru/news/f1-193610.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T07:52:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/irvine/193610.jpg"
-    },
-    {
-      "title": "Увольнение Тоньиналли из Ferrari не связано с Хэмилтоном",
-      "url": "https://www.f1news.ru/news/f1-193609.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T16:30:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/hamilton/193609.jpg"
-    },
-    {
-      "title": "Боно: Кими очень точно описывает, что чувствует за рулём",
-      "url": "https://www.f1news.ru/news/f1-193604.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T16:12:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/186595.jpg"
-    },
-    {
-      "title": "Штайнер: Колетта и Ривола имеют равные шансы",
-      "url": "https://www.f1news.ru/news/f1-193608.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T15:04:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/steiner/183500.jpg"
-    },
-    {
-      "title": "На Мадринге появятся три места для обгонов",
-      "url": "https://www.f1news.ru/news/f1-193607.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-18T14:15:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193607.jpg"
     },
     {
       "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
@@ -189,15 +198,6 @@
       "publishedAt": "2026-12-17T08:27:32+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/68VwXBX2/s6/top-50-2026-dotcom40.jpg"
-    },
-    {
-      "title": "Autosport Top 50 of 2026: #31 Rafael Camara",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-17T08:23:16+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/6zoDr4p0/s6/top-50-2026-dotcom31.jpg"
     }
   ]
 }
