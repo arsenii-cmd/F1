@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-20T14:37:26.875156+00:00",
+  "updatedAt": "2026-12-20T20:08:40.597206+00:00",
   "articles": [
+    {
+      "title": "Сроки действующих контрактов с трассами",
+      "url": "https://www.f1news.ru/news/f1-193629.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-20T16:22:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/141833.jpg"
+    },
+    {
+      "title": "Штайнер: Не думаю, что Ferrari подошёл бы мой план",
+      "url": "https://www.f1news.ru/news/f1-193628.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-20T15:13:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/steiner/192354.jpg"
+    },
+    {
+      "title": "FIA изменила систему начисления баллов для суперлицензии",
+      "url": "https://www.f1news.ru/news/f1-193627.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-20T14:41:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/fia/123843.jpg"
+    },
     {
       "title": "Доход FIA впервые превысит 10 миллионов евро",
       "url": "https://www.f1news.ru/news/f1-193625.html",
@@ -126,33 +153,6 @@
       "publishedAt": "2026-12-19T11:18:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/193616.jpg"
-    },
-    {
-      "title": "Новое руководство Honda нацелено на победы",
-      "url": "https://www.f1news.ru/news/f1-193615.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T10:50:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/honda/193615.jpg"
-    },
-    {
-      "title": "Джордж Расселл поделился планами на каникулы",
-      "url": "https://www.f1news.ru/news/f1-193612.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T10:08:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/russell/193612.jpg"
-    },
-    {
-      "title": "В GM открыли завод по производству моторов для Ф1",
-      "url": "https://www.f1news.ru/news/f1-193614.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T09:46:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193614.jpg"
     },
     {
       "title": "Cadillac opens factory for F1 2030 V8 engines",
