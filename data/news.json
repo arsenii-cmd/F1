@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-21T05:50:10.252441+00:00",
+  "updatedAt": "2026-12-21T17:57:45.344946+00:00",
   "articles": [
+    {
+      "title": "McLaren MCL40 получит вторую жизнь после 2026 года",
+      "url": "https://www.f1news.ru/news/f1-193642.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T16:27:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mclaren/193642.jpg"
+    },
+    {
+      "title": "Формула 1 сообщает о рекордной посещаемости",
+      "url": "https://www.f1news.ru/news/f1-193641.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T15:37:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193641.jpg"
+    },
+    {
+      "title": "Антонелли побывал на приёме у папы римского Лео XIV",
+      "url": "https://www.f1news.ru/news/f1-193639.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T14:32:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/antonelli/193639.jpg"
+    },
+    {
+      "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+      "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-21T13:38:29+00:00",
+      "category": "tech",
+      "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg"
+    },
+    {
+      "title": "Перемены в руководстве Aston Martin",
+      "url": "https://www.f1news.ru/news/f1-193638.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T13:15:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/lawrence_stroll/193638.jpg"
+    },
+    {
+      "title": "«Гиперскорость» – новый фильм о Genesis Magma Racing",
+      "url": "https://www.f1news.ru/news/autosport-193637.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T12:53:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/abiteboul/193637.jpg"
+    },
+    {
+      "title": "Отмар Сафнауэр о двух проблемах Хорнера в Ferrari",
+      "url": "https://www.f1news.ru/news/f1-193636.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T12:18:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/szafnauer/188772.jpg"
+    },
+    {
+      "title": "Хункаделла: Макс настроен только на победу в Дайтоне",
+      "url": "https://www.f1news.ru/news/autosport-193635.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T11:07:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/max_verstappen/193635.jpg"
+    },
+    {
+      "title": "Франко Колапинто сыграл с Лионелем Месси",
+      "url": "https://www.f1news.ru/news/f1-193634.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T10:42:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/colapinto/193634.jpg"
+    },
+    {
+      "title": "Коннор Зилич: Макс вовсе не такой, каким его считают",
+      "url": "https://www.f1news.ru/news/autosport-193633.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T09:33:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/max_verstappen/193633.jpg"
+    },
+    {
+      "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
+      "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-21T09:24:17+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/0mXyMaM6/s6/max-verstappen-red-bull-racing-2.jpg"
+    },
+    {
+      "title": "Итоги сезона: McLaren Mastercard F1 Team",
+      "url": "https://www.f1news.ru/news/f1-193587.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T09:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mclaren/193587.jpg"
+    },
+    {
+      "title": "Монтойя: Бывшие гонщики способны руководить командой",
+      "url": "https://www.f1news.ru/news/f1-193632.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T08:22:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/nrosberg/186588.jpg"
+    },
+    {
+      "title": "Президент Ferrari провёл переговоры с Массимо Риволой",
+      "url": "https://www.f1news.ru/news/f1-193631.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T07:30:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vigna/193631.jpg"
+    },
+    {
+      "title": "Бинотто: На первых тестах мы были близки к катастрофе",
+      "url": "https://www.f1news.ru/news/f1-193630.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T07:11:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/binotto_1/188992.jpg"
+    },
     {
       "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 1",
       "url": "https://www.f1news.ru/novel/predel/192622.shtml",
@@ -29,24 +164,6 @@
       "image": "https://c.f1news.ru/userfiles/steiner/192354.jpg"
     },
     {
-      "title": "FIA изменила систему начисления баллов для суперлицензии",
-      "url": "https://www.f1news.ru/news/f1-193627.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-20T14:41:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/fia/123843.jpg"
-    },
-    {
-      "title": "Доход FIA впервые превысит 10 миллионов евро",
-      "url": "https://www.f1news.ru/news/f1-193625.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-20T13:18:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/sulayem/189523.jpg"
-    },
-    {
       "title": "F1 2027 pre-season testing: All dates, details and key information",
       "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -54,105 +171,6 @@
       "publishedAt": "2026-12-20T13:00:03+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg"
-    },
-    {
-      "title": "Хорнер может возглавить Williams?",
-      "url": "https://www.f1news.ru/news/f1-193624.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-20T12:33:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/vowles/192052.jpg"
-    },
-    {
-      "title": "Неожиданные сложности у этапа Формулы Е в Брэндс-Хэтч",
-      "url": "https://www.f1news.ru/news/autosport-193626.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-20T11:17:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193626.jpg"
-    },
-    {
-      "title": "Вольфф: Кими по-настоящему предан своему делу",
-      "url": "https://www.f1news.ru/news/f1-193623.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-20T10:07:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/192268.jpg"
-    },
-    {
-      "title": "Итоги сезона: Visa Cash App Racing Bulls F1 Team",
-      "url": "https://www.f1news.ru/news/f1-193570.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-20T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/racingbulls/193570.jpg"
-    },
-    {
-      "title": "Эдди Ирвайн: Кими удивительно быстр в гонках",
-      "url": "https://www.f1news.ru/news/f1-193622.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-20T08:05:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193622.jpg"
-    },
-    {
-      "title": "Архив: Эрик Булье о проблемах Honda и Заке Брауне",
-      "url": "https://www.f1news.ru/interview/boullier/123499.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-20T06:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/boullier/123499.jpg"
-    },
-    {
-      "title": "Росберг: Расселлу нужны один-два удачных уик-энда",
-      "url": "https://www.f1news.ru/news/f1-193620.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T16:44:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/russell/192792-1.webp"
-    },
-    {
-      "title": "Антонелли отпраздновал титул с болельщиками в Имоле",
-      "url": "https://www.f1news.ru/news/f1-193619.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T15:01:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193619.jpg"
-    },
-    {
-      "title": "Герхард Бергер не удивлен сменой руководства Ferrari",
-      "url": "https://www.f1news.ru/news/f1-193617.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T14:30:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/berger/193617.jpg"
-    },
-    {
-      "title": "Ограничения аэродинамических тестов в начале 2027-го",
-      "url": "https://www.f1news.ru/tech/193618.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T13:04:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/193618.jpg"
-    },
-    {
-      "title": "Зак Браун готов поддержать Honda",
-      "url": "https://www.f1news.ru/news/f1-193613.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-19T12:22:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/brown/191441.jpg"
     },
     {
       "title": "Cadillac opens factory for F1 2030 V8 engines",
@@ -180,24 +198,6 @@
       "publishedAt": "2026-12-17T17:00:03+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg"
-    },
-    {
-      "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-17T08:30:27+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/0mXyaMq6/s6/top-50-2026-dotcom49.jpg"
-    },
-    {
-      "title": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-17T08:27:32+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/68VwXBX2/s6/top-50-2026-dotcom40.jpg"
     }
   ]
 }
