@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-22T11:43:55.220777+00:00",
+  "updatedAt": "2026-12-22T19:25:51.420942+00:00",
   "articles": [
+    {
+      "title": "24 декабря начнётся обязательный зимний перерыв",
+      "url": "https://www.f1news.ru/news/f1-193656.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-22T17:05:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/172178.jpg"
+    },
+    {
+      "title": "FIA опубликовала заявочный лист Формулы 1 на 2027 год",
+      "url": "https://www.f1news.ru/news/f1-193655.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-22T16:44:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/fia/193655.jpg"
+    },
+    {
+      "title": "Джек Дуэн дебютирует в японской серии SUPER GT",
+      "url": "https://www.f1news.ru/news/autosport-193654.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-22T15:54:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/doohan/193654.jpg"
+    },
+    {
+      "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
+      "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-22T15:18:48+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg"
+    },
+    {
+      "title": "Gucci Racing Alpine A527 покажут 17 февраля",
+      "url": "https://www.f1news.ru/news/f1-193653.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-22T14:29:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/alpinef1team/193653.jpg"
+    },
+    {
+      "title": "Вольфф: Мы не разучились строить быстрые машины",
+      "url": "https://www.f1news.ru/news/f1-193652.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-22T13:15:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/russell/192501.jpg"
+    },
+    {
+      "title": "Алан Пермейн о причинах успеха Racing Bulls в 2026-м",
+      "url": "https://www.f1news.ru/news/f1-193651.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-22T12:32:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/permane/193651.jpg"
+    },
+    {
+      "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
+      "url": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-22T11:48:45+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/0arKkQM2/s6/christian-horner-red-bull-raci-2.jpg"
+    },
     {
       "title": "Леклер: Мы достигли максимума по числу гонок",
       "url": "https://www.f1news.ru/news/f1-193650.html",
@@ -101,24 +173,6 @@
       "image": "https://c.f1news.ru/userfiles/mclaren/193642.jpg"
     },
     {
-      "title": "Формула 1 сообщает о рекордной посещаемости",
-      "url": "https://www.f1news.ru/news/f1-193641.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-21T15:37:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193641.jpg"
-    },
-    {
-      "title": "Антонелли побывал на приёме у папы римского Лео XIV",
-      "url": "https://www.f1news.ru/news/f1-193639.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-21T14:32:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/antonelli/193639.jpg"
-    },
-    {
       "title": "Cowell leaves Aston Martin as former Honda engineer joins",
       "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -126,42 +180,6 @@
       "publishedAt": "2026-12-21T13:38:29+00:00",
       "category": "tech",
       "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg"
-    },
-    {
-      "title": "Перемены в руководстве Aston Martin",
-      "url": "https://www.f1news.ru/news/f1-193638.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-21T13:15:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/lawrence_stroll/193638.jpg"
-    },
-    {
-      "title": "«Гиперскорость» – новый фильм о Genesis Magma Racing",
-      "url": "https://www.f1news.ru/news/autosport-193637.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-21T12:53:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/abiteboul/193637.jpg"
-    },
-    {
-      "title": "Отмар Сафнауэр о двух проблемах Хорнера в Ferrari",
-      "url": "https://www.f1news.ru/news/f1-193636.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-21T12:18:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/szafnauer/188772.jpg"
-    },
-    {
-      "title": "Хункаделла: Макс настроен только на победу в Дайтоне",
-      "url": "https://www.f1news.ru/news/autosport-193635.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-21T11:07:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/max_verstappen/193635.jpg"
     },
     {
       "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
@@ -180,24 +198,6 @@
       "publishedAt": "2026-12-20T13:00:03+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg"
-    },
-    {
-      "title": "Cadillac opens factory for F1 2030 V8 engines",
-      "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-19T08:18:07+00:00",
-      "category": "tech",
-      "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg"
-    },
-    {
-      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
-      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-18T09:20:57+00:00",
-      "category": "tech",
-      "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg"
     }
   ]
 }
