@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-21T17:57:45.344946+00:00",
+  "updatedAt": "2026-12-22T02:11:53.097269+00:00",
   "articles": [
+    {
+      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 2.1",
+      "url": "https://www.f1news.ru/novel/predel/193160.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T21:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193427.jpg"
+    },
+    {
+      "title": "Aston Martin и Prodrive представили AMR Dreadnought",
+      "url": "https://www.f1news.ru/news/autosport-193643.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-21T20:53:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/alonso/193643-1.jpg"
+    },
     {
       "title": "McLaren MCL40 получит вторую жизнь после 2026 года",
       "url": "https://www.f1news.ru/news/f1-193642.html",
@@ -144,24 +162,6 @@
       "publishedAt": "2026-12-20T21:00:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/193427.jpg"
-    },
-    {
-      "title": "Сроки действующих контрактов с трассами",
-      "url": "https://www.f1news.ru/news/f1-193629.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-20T16:22:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/141833.jpg"
-    },
-    {
-      "title": "Штайнер: Не думаю, что Ferrari подошёл бы мой план",
-      "url": "https://www.f1news.ru/news/f1-193628.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-20T15:13:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/steiner/192354.jpg"
     },
     {
       "title": "F1 2027 pre-season testing: All dates, details and key information",
