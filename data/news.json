@@ -1,6 +1,69 @@
 {
-  "updatedAt": "2026-12-23T00:32:12.997448+00:00",
+  "updatedAt": "2026-12-23T11:35:14.396631+00:00",
   "articles": [
+    {
+      "title": "Рождественская открытка Берни Экклстоуна",
+      "url": "https://www.f1news.ru/news/f1-193661.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-23T11:26:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/ecclestone/193661.jpg"
+    },
+    {
+      "title": "Берман: В начале сезона помогли проблемы соперников",
+      "url": "https://www.f1news.ru/news/f1-193660.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-23T10:18:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bearman/191648.jpg"
+    },
+    {
+      "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
+      "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-23T09:26:38+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg"
+    },
+    {
+      "title": "Бриаторе отказался возглавить Ferrari, Комацу – кандидат",
+      "url": "https://www.f1news.ru/news/f1-193659.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-23T09:22:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/horner/193659.jpg"
+    },
+    {
+      "title": "Итоги сезона: Scuderia Ferrari HP",
+      "url": "https://www.f1news.ru/news/f1-193621.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-23T09:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/ferrari/193621.jpg"
+    },
+    {
+      "title": "Боттас: В этом году сложно оценить мои выступления",
+      "url": "https://www.f1news.ru/news/f1-193658.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-23T08:33:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bottas/193658.jpg"
+    },
+    {
+      "title": "Энгель станет напарником Феттеля в Гонке чемпионов",
+      "url": "https://www.f1news.ru/news/f1-193657.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-23T06:02:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/lawson_1/193465.webp"
+    },
     {
       "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 2.2",
       "url": "https://www.f1news.ru/novel/predel/193161.shtml",
@@ -119,60 +182,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/2dE7BeBY/s6/oscar-piastri-mclaren.jpg"
     },
     {
-      "title": "В Ferrari начали переговоры с Кристианом Хорнером",
-      "url": "https://www.f1news.ru/news/f1-193647.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-22T09:25:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/horner/193647.jpg"
-    },
-    {
-      "title": "Итоги сезона: Oracle Red Bull Racing",
-      "url": "https://www.f1news.ru/news/f1-193606.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-22T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/redbullracing/193606.jpg"
-    },
-    {
-      "title": "Маттео Тоньиналли продолжит карьеру в Audi",
-      "url": "https://www.f1news.ru/news/f1-193646.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-22T08:53:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/togninalli/193646.jpg"
-    },
-    {
-      "title": "Браун: Болельщики хотят знать, как устроена Формула 1",
-      "url": "https://www.f1news.ru/news/f1-193645.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-22T08:17:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/brown/191520.jpg"
-    },
-    {
-      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 2.1",
-      "url": "https://www.f1news.ru/novel/predel/193160.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-21T21:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193427.jpg"
-    },
-    {
-      "title": "Aston Martin и Prodrive представили AMR Dreadnought",
-      "url": "https://www.f1news.ru/news/autosport-193643.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-21T20:53:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/alonso/193643-1.jpg"
-    },
-    {
       "title": "Cowell leaves Aston Martin as former Honda engineer joins",
       "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -189,15 +198,6 @@
       "publishedAt": "2026-12-21T09:24:17+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/0mXyMaM6/s6/max-verstappen-red-bull-racing-2.jpg"
-    },
-    {
-      "title": "F1 2027 pre-season testing: All dates, details and key information",
-      "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-20T13:00:03+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg"
     }
   ]
 }
