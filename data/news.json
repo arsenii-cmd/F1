@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-22T19:25:51.420942+00:00",
+  "updatedAt": "2026-12-23T00:32:12.997448+00:00",
   "articles": [
+    {
+      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 2.2",
+      "url": "https://www.f1news.ru/novel/predel/193161.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-22T21:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193427.jpg"
+    },
     {
       "title": "24 декабря начнётся обязательный зимний перерыв",
       "url": "https://www.f1news.ru/news/f1-193656.html",
@@ -162,15 +171,6 @@
       "publishedAt": "2026-12-21T20:53:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/alonso/193643-1.jpg"
-    },
-    {
-      "title": "McLaren MCL40 получит вторую жизнь после 2026 года",
-      "url": "https://www.f1news.ru/news/f1-193642.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-21T16:27:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mclaren/193642.jpg"
     },
     {
       "title": "Cowell leaves Aston Martin as former Honda engineer joins",
