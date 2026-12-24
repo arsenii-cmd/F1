@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-24T00:28:09.449715+00:00",
+  "updatedAt": "2026-12-24T11:38:31.387075+00:00",
   "articles": [
+    {
+      "title": "Алонсо: Формуле 1 нужно вернуться к истокам",
+      "url": "https://www.f1news.ru/news/f1-193671.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T11:22:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/stroll/192446.jpg"
+    },
+    {
+      "title": "Монтойя: Хорнер может уволить половину итальянцев",
+      "url": "https://www.f1news.ru/news/f1-193670.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T10:17:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/hamilton/193609.webp"
+    },
+    {
+      "title": "Сделка с Gucci принесёт Alpine до $60 млн в год",
+      "url": "https://www.f1news.ru/news/f1-193669.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T09:18:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/alpinef1team/193669.jpg"
+    },
+    {
+      "title": "Итоги сезона: Mercedes-AMG PETRONAS F1 Team",
+      "url": "https://www.f1news.ru/news/f1-193640.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T09:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mercedes/193640.jpg"
+    },
+    {
+      "title": "В Cadillac близки к контракту со спонсором McLaren",
+      "url": "https://www.f1news.ru/news/f1-193668.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T08:32:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/cadillacf1/193668.jpg"
+    },
+    {
+      "title": "Серра: У наших гонщиков схожие требования к машине",
+      "url": "https://www.f1news.ru/news/f1-193667.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T07:49:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/hamilton/193500.webp"
+    },
     {
       "title": "Сайнс: Опыт неудачного сезона поможет команде",
       "url": "https://www.f1news.ru/news/f1-193666.html",
@@ -101,51 +155,6 @@
       "image": "https://c.f1news.ru/userfiles/bottas/193658.jpg"
     },
     {
-      "title": "Энгель станет напарником Феттеля в Гонке чемпионов",
-      "url": "https://www.f1news.ru/news/f1-193657.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T06:02:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/lawson_1/193465.webp"
-    },
-    {
-      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 2.2",
-      "url": "https://www.f1news.ru/novel/predel/193161.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-22T21:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193427.jpg"
-    },
-    {
-      "title": "24 декабря начнётся обязательный зимний перерыв",
-      "url": "https://www.f1news.ru/news/f1-193656.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-22T17:05:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/172178.jpg"
-    },
-    {
-      "title": "FIA опубликовала заявочный лист Формулы 1 на 2027 год",
-      "url": "https://www.f1news.ru/news/f1-193655.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-22T16:44:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/fia/193655.jpg"
-    },
-    {
-      "title": "Джек Дуэн дебютирует в японской серии SUPER GT",
-      "url": "https://www.f1news.ru/news/autosport-193654.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-22T15:54:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/doohan/193654.jpg"
-    },
-    {
       "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
       "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -153,15 +162,6 @@
       "publishedAt": "2026-12-22T15:18:48+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg"
-    },
-    {
-      "title": "Gucci Racing Alpine A527 покажут 17 февраля",
-      "url": "https://www.f1news.ru/news/f1-193653.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-22T14:29:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/alpinef1team/193653.jpg"
     },
     {
       "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
