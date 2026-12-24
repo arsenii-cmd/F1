@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-24T11:38:31.387075+00:00",
+  "updatedAt": "2026-12-24T18:52:27.850074+00:00",
   "articles": [
+    {
+      "title": "Серхио Перес снялся в шестом сезоне «Эмили в Париже»",
+      "url": "https://www.f1news.ru/news/f1-193677.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T16:42:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/perez/193677-1.jpg"
+    },
+    {
+      "title": "Бортолето: Теперь я хочу добиться большего",
+      "url": "https://www.f1news.ru/news/f1-193675.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T15:30:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/bortoleto/192621.jpg"
+    },
+    {
+      "title": "Гонщики McLaren поздравили болельщиков",
+      "url": "https://www.f1news.ru/news/f1-193674.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T14:49:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/norris/193674.jpg"
+    },
+    {
+      "title": "Рождественская открытка от Mercedes",
+      "url": "https://www.f1news.ru/news/f1-193673.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T13:39:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mercedes/193673.jpg"
+    },
+    {
+      "title": "Гонщики снова сыграли в «Тайного Санту»",
+      "url": "https://www.f1news.ru/news/f1-193672.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-24T12:32:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/179380.jpg"
+    },
     {
       "title": "Алонсо: Формуле 1 нужно вернуться к истокам",
       "url": "https://www.f1news.ru/news/f1-193671.html",
@@ -101,24 +146,6 @@
       "image": "https://c.f1news.ru/userfiles/horner/193662.jpg"
     },
     {
-      "title": "Рождественская открытка Берни Экклстоуна",
-      "url": "https://www.f1news.ru/news/f1-193661.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T11:26:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/ecclestone/193661.jpg"
-    },
-    {
-      "title": "Берман: В начале сезона помогли проблемы соперников",
-      "url": "https://www.f1news.ru/news/f1-193660.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T10:18:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bearman/191648.jpg"
-    },
-    {
       "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
       "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -126,33 +153,6 @@
       "publishedAt": "2026-12-23T09:26:38+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg"
-    },
-    {
-      "title": "Бриаторе отказался возглавить Ferrari, Комацу – кандидат",
-      "url": "https://www.f1news.ru/news/f1-193659.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T09:22:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/horner/193659.jpg"
-    },
-    {
-      "title": "Итоги сезона: Scuderia Ferrari HP",
-      "url": "https://www.f1news.ru/news/f1-193621.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/ferrari/193621.jpg"
-    },
-    {
-      "title": "Боттас: В этом году сложно оценить мои выступления",
-      "url": "https://www.f1news.ru/news/f1-193658.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T08:33:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bottas/193658.jpg"
     },
     {
       "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
