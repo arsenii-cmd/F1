@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-25T15:47:37.715003+00:00",
+  "updatedAt": "2026-12-25T21:21:22.342517+00:00",
   "articles": [
+    {
+      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 4.1",
+      "url": "https://www.f1news.ru/novel/predel/193267.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T21:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193427.jpg"
+    },
+    {
+      "title": "Семейство Кими Райкконена справляет Рождество",
+      "url": "https://www.f1news.ru/news/f1-193687.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T16:10:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/raikkonen/193687.jpg"
+    },
     {
       "title": "Oscar Piastri: First time in my career I had to adapt so much",
       "url": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -144,24 +162,6 @@
       "publishedAt": "2026-12-24T12:32:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/179380.jpg"
-    },
-    {
-      "title": "Алонсо: Формуле 1 нужно вернуться к истокам",
-      "url": "https://www.f1news.ru/news/f1-193671.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-24T11:22:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/stroll/192446.jpg"
-    },
-    {
-      "title": "Монтойя: Хорнер может уволить половину итальянцев",
-      "url": "https://www.f1news.ru/news/f1-193670.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-24T10:17:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/hamilton/193609.webp"
     },
     {
       "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
