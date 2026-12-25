@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-12-25T06:26:27.851504+00:00",
+  "updatedAt": "2026-12-25T15:47:37.715003+00:00",
   "articles": [
+    {
+      "title": "Oscar Piastri: First time in my career I had to adapt so much",
+      "url": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-25T15:30:05+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg"
+    },
+    {
+      "title": "Бывшая Bugatti Михаэля Шумахера выставлена на аукцион",
+      "url": "https://www.f1news.ru/news/f1-193686.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T15:25:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mschumacher/193686.jpg"
+    },
+    {
+      "title": "Хаджар: Благодаря Максу я сделал большой шаг вперёд",
+      "url": "https://www.f1news.ru/news/f1-193685.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T14:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hadjar_1/193685.jpg"
+    },
+    {
+      "title": "Пресса выяснила новые подробности о Ferrari SF-27",
+      "url": "https://www.f1news.ru/news/f1-193684.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T12:18:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/ferrari/193684.jpg"
+    },
+    {
+      "title": "Ричардс: Наша с Алонсо цель – подняться на подиум в Дакаре",
+      "url": "https://www.f1news.ru/news/autosport-193683.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T11:23:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/alonso/193683.jpg"
+    },
+    {
+      "title": "В FIA признали чрезмерную сложность новых машин Ф1",
+      "url": "https://www.f1news.ru/news/f1-193680.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T10:31:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/tombazis/193680.jpg"
+    },
+    {
+      "title": "В Haas постараются избежать повторения прежних ошибок",
+      "url": "https://www.f1news.ru/news/f1-193679.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T09:54:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/komatsu/193679.jpg"
+    },
+    {
+      "title": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
+      "url": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-25T09:00:02+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg"
+    },
+    {
+      "title": "Статистика: Итоги сезона 2026 года",
+      "url": "https://www.f1news.ru/Championship/2026/season/index.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T09:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193111.jpg"
+    },
+    {
+      "title": "Формула E: Гонка в Остине пройдёт на трассе NASCAR",
+      "url": "https://www.f1news.ru/news/autosport-193678.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T07:47:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/userfiles/193678.jpg"
+    },
+    {
+      "title": "Формула 1 празднует Рождество",
+      "url": "https://www.f1news.ru/news/f1-62993.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-25T07:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/pic/big/christmas.jpg"
+    },
     {
       "title": "Серхио Перес снялся в шестом сезоне «Эмили в Париже»",
       "url": "https://www.f1news.ru/news/f1-193677.html",
@@ -65,87 +164,6 @@
       "image": "https://c.f1news.ru/gallery/article-photo/userfiles/hamilton/193609.webp"
     },
     {
-      "title": "Сделка с Gucci принесёт Alpine до $60 млн в год",
-      "url": "https://www.f1news.ru/news/f1-193669.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-24T09:18:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/alpinef1team/193669.jpg"
-    },
-    {
-      "title": "Итоги сезона: Mercedes-AMG PETRONAS F1 Team",
-      "url": "https://www.f1news.ru/news/f1-193640.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-24T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mercedes/193640.jpg"
-    },
-    {
-      "title": "В Cadillac близки к контракту со спонсором McLaren",
-      "url": "https://www.f1news.ru/news/f1-193668.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-24T08:32:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/cadillacf1/193668.jpg"
-    },
-    {
-      "title": "Серра: У наших гонщиков схожие требования к машине",
-      "url": "https://www.f1news.ru/news/f1-193667.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-24T07:49:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/hamilton/193500.webp"
-    },
-    {
-      "title": "Сайнс: Опыт неудачного сезона поможет команде",
-      "url": "https://www.f1news.ru/news/f1-193666.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T16:41:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/sainz-junior/193246.webp"
-    },
-    {
-      "title": "Штайнер: Пиастри может стать опорой для Audi",
-      "url": "https://www.f1news.ru/news/f1-193665.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T15:38:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/piastri/193236.webp"
-    },
-    {
-      "title": "Алонсо: Я всегда оптимистично настроен",
-      "url": "https://www.f1news.ru/news/f1-193664.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T14:28:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/alonso/191436.webp"
-    },
-    {
-      "title": "Шектер: Энцо нравилась конкуренция гонщиков",
-      "url": "https://www.f1news.ru/news/f1-193663.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T13:02:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/scheckter/193663.jpg"
-    },
-    {
-      "title": "Вассёр работал в Ferrari в режиме частичной занятости",
-      "url": "https://www.f1news.ru/news/f1-193662.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-23T12:18:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/horner/193662.jpg"
-    },
-    {
       "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
       "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -180,24 +198,6 @@
       "publishedAt": "2026-12-22T09:25:53+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/2dE7BeBY/s6/oscar-piastri-mclaren.jpg"
-    },
-    {
-      "title": "Cowell leaves Aston Martin as former Honda engineer joins",
-      "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-21T13:38:29+00:00",
-      "category": "tech",
-      "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg"
-    },
-    {
-      "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
-      "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-21T09:24:17+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/0mXyMaM6/s6/max-verstappen-red-bull-racing-2.jpg"
     }
   ]
 }
