@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-26T20:10:30.828819+00:00",
+  "updatedAt": "2026-12-26T23:43:50.700537+00:00",
   "articles": [
+    {
+      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 4.2",
+      "url": "https://www.f1news.ru/novel/predel/193425.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-26T21:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193427.jpg"
+    },
+    {
+      "title": "Элканн склонен выбрать Хорнера, Винья – д’Амброзио",
+      "url": "https://www.f1news.ru/news/f1-193696.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-26T20:20:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/horner/193696.jpg"
+    },
     {
       "title": "Команды соревнуются, создавая праздничные открытки",
       "url": "https://www.f1news.ru/news/f1-193695.html",
@@ -162,24 +180,6 @@
       "publishedAt": "2026-12-25T11:23:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/alonso/193683.jpg"
-    },
-    {
-      "title": "В FIA признали чрезмерную сложность новых машин Ф1",
-      "url": "https://www.f1news.ru/news/f1-193680.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-25T10:31:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/tombazis/193680.jpg"
-    },
-    {
-      "title": "В Haas постараются избежать повторения прежних ошибок",
-      "url": "https://www.f1news.ru/news/f1-193679.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-25T09:54:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/komatsu/193679.jpg"
     },
     {
       "title": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
