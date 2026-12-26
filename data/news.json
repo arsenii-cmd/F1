@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-26T14:56:49.375871+00:00",
+  "updatedAt": "2026-12-26T20:10:30.828819+00:00",
   "articles": [
+    {
+      "title": "Команды соревнуются, создавая праздничные открытки",
+      "url": "https://www.f1news.ru/news/f1-193695.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-26T17:11:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193695.jpg"
+    },
+    {
+      "title": "Мекис: За конкурентоспособность приходится платить",
+      "url": "https://www.f1news.ru/news/f1-193694.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-26T15:28:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mekies/193694.jpg"
+    },
+    {
+      "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
+      "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-26T15:00:02+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg"
+    },
     {
       "title": "Чандхок: Новому главе Ferrari надо дать два или три сезона",
       "url": "https://www.f1news.ru/news/f1-193693.html",
@@ -164,24 +191,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg"
     },
     {
-      "title": "Статистика: Итоги сезона 2026 года",
-      "url": "https://www.f1news.ru/Championship/2026/season/index.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-25T09:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193111.jpg"
-    },
-    {
-      "title": "Формула E: Гонка в Остине пройдёт на трассе NASCAR",
-      "url": "https://www.f1news.ru/news/autosport-193678.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-25T07:47:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/userfiles/193678.jpg"
-    },
-    {
       "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
       "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -189,15 +198,6 @@
       "publishedAt": "2026-12-23T09:26:38+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg"
-    },
-    {
-      "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
-      "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-22T15:18:48+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg"
     }
   ]
 }
