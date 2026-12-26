@@ -1,6 +1,69 @@
 {
-  "updatedAt": "2026-12-26T06:06:43.006275+00:00",
+  "updatedAt": "2026-12-26T14:56:49.375871+00:00",
   "articles": [
+    {
+      "title": "Чандхок: Новому главе Ferrari надо дать два или три сезона",
+      "url": "https://www.f1news.ru/news/f1-193693.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-26T14:09:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/chandhok/193693.jpg"
+    },
+    {
+      "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
+      "url": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-26T13:00:03+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8k7R6/s6/ricciardo-and-vettel-in-canada-2.jpg"
+    },
+    {
+      "title": "Ферстаппен не любит зиму, потому что холодно и темно",
+      "url": "https://www.f1news.ru/news/f1-193692.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-26T12:44:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/max_verstappen/193692.jpg"
+    },
+    {
+      "title": "Формула 1 и Голливуд готовы заняться новыми проектами",
+      "url": "https://www.f1news.ru/news/f1-193691.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-26T10:57:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/domenicali/193691.jpg"
+    },
+    {
+      "title": "Пиастри: Такие сезоны способствуют закалке характера",
+      "url": "https://www.f1news.ru/news/f1-193690.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-26T09:43:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/piastri/193690.jpg"
+    },
+    {
+      "title": "Honda details the reasons behind its struggles in F1 2026",
+      "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-26T09:35:49+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/YvKBzEe6/s6/fernando-alonso-aston-martin-r-2.jpg"
+    },
+    {
+      "title": "Алонсо включил себя в тройку лучших гонщиков",
+      "url": "https://www.f1news.ru/news/f1-193689.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-26T07:32:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/alonso/193689.jpg"
+    },
     {
       "title": "Архив: Тото Вольфф о России, Петрове, Кубице и Mercedes",
       "url": "https://www.f1news.ru/interview/wolff/87913.shtml",
@@ -119,51 +182,6 @@
       "image": "https://c.f1news.ru/userfiles/193678.jpg"
     },
     {
-      "title": "Формула 1 празднует Рождество",
-      "url": "https://www.f1news.ru/news/f1-62993.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-25T07:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/pic/big/christmas.jpg"
-    },
-    {
-      "title": "Серхио Перес снялся в шестом сезоне «Эмили в Париже»",
-      "url": "https://www.f1news.ru/news/f1-193677.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-24T16:42:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/perez/193677-1.jpg"
-    },
-    {
-      "title": "Бортолето: Теперь я хочу добиться большего",
-      "url": "https://www.f1news.ru/news/f1-193675.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-24T15:30:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/bortoleto/192621.jpg"
-    },
-    {
-      "title": "Гонщики McLaren поздравили болельщиков",
-      "url": "https://www.f1news.ru/news/f1-193674.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-24T14:49:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/norris/193674.jpg"
-    },
-    {
-      "title": "Рождественская открытка от Mercedes",
-      "url": "https://www.f1news.ru/news/f1-193673.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-24T13:39:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mercedes/193673.jpg"
-    },
-    {
       "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
       "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -180,24 +198,6 @@
       "publishedAt": "2026-12-22T15:18:48+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg"
-    },
-    {
-      "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
-      "url": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-22T11:48:45+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/0arKkQM2/s6/christian-horner-red-bull-raci-2.jpg"
-    },
-    {
-      "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
-      "url": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-22T09:25:53+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/2dE7BeBY/s6/oscar-piastri-mclaren.jpg"
     }
   ]
 }
