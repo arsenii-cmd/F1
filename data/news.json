@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-27T15:24:48.282388+00:00",
+  "updatedAt": "2026-12-27T20:43:52.665406+00:00",
   "articles": [
+    {
+      "title": "Дэвидсон о невезении, с которым не смог совладать Расселл",
+      "url": "https://www.f1news.ru/news/f1-193704.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-27T18:52:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/russell/193704.jpg"
+    },
+    {
+      "title": "Ферстаппен: Всё, что я предрекал, в полной мере сбылось",
+      "url": "https://www.f1news.ru/interview/max_verstappen/193703.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-27T17:31:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/max_verstappen/193703.jpg"
+    },
+    {
+      "title": "Новые бизнес-проекты гонщиков Ф1, стартовавшие в 2026-м",
+      "url": "https://www.f1news.ru/news/f1-193702.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-27T15:36:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193702.jpg"
+    },
     {
       "title": "Арну: Хорнеру в Ferrari должны предоставить карт-бланш",
       "url": "https://www.f1news.ru/news/f1-193701.html",
@@ -155,15 +182,6 @@
       "image": "https://c.f1news.ru/userfiles/domenicali/193691.jpg"
     },
     {
-      "title": "Пиастри: Такие сезоны способствуют закалке характера",
-      "url": "https://www.f1news.ru/news/f1-193690.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-26T09:43:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/piastri/193690.jpg"
-    },
-    {
       "title": "Honda details the reasons behind its struggles in F1 2026",
       "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -171,24 +189,6 @@
       "publishedAt": "2026-12-26T09:35:49+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/YvKBzEe6/s6/fernando-alonso-aston-martin-r-2.jpg"
-    },
-    {
-      "title": "Алонсо включил себя в тройку лучших гонщиков",
-      "url": "https://www.f1news.ru/news/f1-193689.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-26T07:32:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/alonso/193689.jpg"
-    },
-    {
-      "title": "Архив: Тото Вольфф о России, Петрове, Кубице и Mercedes",
-      "url": "https://www.f1news.ru/interview/wolff/87913.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-26T06:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193682.jpg"
     },
     {
       "title": "Oscar Piastri: First time in my career I had to adapt so much",
