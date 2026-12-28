@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-27T20:43:52.665406+00:00",
+  "updatedAt": "2026-12-28T06:51:36.733057+00:00",
   "articles": [
+    {
+      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 4.3",
+      "url": "https://www.f1news.ru/novel/predel/193426.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-27T21:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193427.jpg"
+    },
     {
       "title": "Дэвидсон о невезении, с которым не смог совладать Расселл",
       "url": "https://www.f1news.ru/news/f1-193704.html",
@@ -171,15 +180,6 @@
       "publishedAt": "2026-12-26T12:44:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/max_verstappen/193692.jpg"
-    },
-    {
-      "title": "Формула 1 и Голливуд готовы заняться новыми проектами",
-      "url": "https://www.f1news.ru/news/f1-193691.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-26T10:57:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/domenicali/193691.jpg"
     },
     {
       "title": "Honda details the reasons behind its struggles in F1 2026",
