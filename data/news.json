@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-12-28T06:51:36.733057+00:00",
+  "updatedAt": "2026-12-28T19:11:16.436380+00:00",
   "articles": [
+    {
+      "title": "Авторы сериала про Гарри Поттера вдохновлялись Ф1",
+      "url": "https://www.f1news.ru/news/f1-193715.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T18:56:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193715.jpg"
+    },
+    {
+      "title": "Алекс Элбон рад, что его технический арсенал стал богаче",
+      "url": "https://www.f1news.ru/news/f1-193714.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T17:49:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/albon_1/193714.jpg"
+    },
+    {
+      "title": "В чём логика возможного выбора Ferrari в пользу д’Амброзио",
+      "url": "https://www.f1news.ru/news/f1-193713.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T17:01:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vigna/193713.jpg"
+    },
+    {
+      "title": "Марк Хьюз о том, почему поместил Алонсо в тройку лучших",
+      "url": "https://www.f1news.ru/news/f1-193712.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T16:03:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/alonso/193712.jpg"
+    },
+    {
+      "title": "The crucial lesson Perez didn’t expect to learn at Cadillac",
+      "url": "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-28T15:00:03+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/01QNx4q0/s6/sergio-perez-cadillac-2.jpg"
+    },
+    {
+      "title": "Мик Шумахер: Переход в IndyCar стал наилучшим решением",
+      "url": "https://www.f1news.ru/news/autosport-193711.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T14:48:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mick_schumacher/193711.jpg"
+    },
+    {
+      "title": "Благодаря Максу продажи билетов в Дайтоне выросли на 74%",
+      "url": "https://www.f1news.ru/news/autosport-193709.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T13:04:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/max_verstappen/193709.jpg"
+    },
+    {
+      "title": "Мнение: Гонщики оказались в положении простых смертных",
+      "url": "https://www.f1news.ru/news/f1-193708.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T11:28:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193708.jpg"
+    },
+    {
+      "title": "The factors behind Red Bull's slow start to F1 2026",
+      "url": "https://www.autosport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-28T09:14:06+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/YMX3RWG2/s6/max-verstappen-red-bull-racing-2.jpg"
+    },
+    {
+      "title": "Култхард разочарован результатами Расселла и Пиастри",
+      "url": "https://www.f1news.ru/news/f1-193706.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T09:14:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/russell/193706.jpg"
+    },
+    {
+      "title": "Винья: Когда речь о личных причинах – дверь открыта",
+      "url": "https://www.f1news.ru/news/f1-193705.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T07:22:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/vigna/193705.jpg"
+    },
     {
       "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 4.3",
       "url": "https://www.f1news.ru/novel/predel/193426.shtml",
@@ -83,69 +182,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/0o5PwE7Y/s6/charles-leclerc-ferrari-lewis--3.jpg"
     },
     {
-      "title": "Мари Боя: Тесты с Aston Martin – лучший день моей жизни",
-      "url": "https://www.f1news.ru/news/f1-193698.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-27T09:45:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/astonmartin/193698.jpg"
-    },
-    {
-      "title": "Лоусон: Самое главное – нам удалось добиться стабильности",
-      "url": "https://www.f1news.ru/news/f1-193697.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-27T07:39:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/lawson_1/193697.jpg"
-    },
-    {
-      "title": "Архив: Кристиан Хорнер о работе руководителя команды",
-      "url": "https://www.f1news.ru/interview/horner/69164.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-27T06:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193681.jpg"
-    },
-    {
-      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 4.2",
-      "url": "https://www.f1news.ru/novel/predel/193425.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-26T21:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193427.jpg"
-    },
-    {
-      "title": "Элканн склонен выбрать Хорнера, Винья – д’Амброзио",
-      "url": "https://www.f1news.ru/news/f1-193696.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-26T20:20:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/horner/193696.jpg"
-    },
-    {
-      "title": "Команды соревнуются, создавая праздничные открытки",
-      "url": "https://www.f1news.ru/news/f1-193695.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-26T17:11:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193695.jpg"
-    },
-    {
-      "title": "Мекис: За конкурентоспособность приходится платить",
-      "url": "https://www.f1news.ru/news/f1-193694.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-26T15:28:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mekies/193694.jpg"
-    },
-    {
       "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
       "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -155,15 +191,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg"
     },
     {
-      "title": "Чандхок: Новому главе Ferrari надо дать два или три сезона",
-      "url": "https://www.f1news.ru/news/f1-193693.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-26T14:09:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/chandhok/193693.jpg"
-    },
-    {
       "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
       "url": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -171,33 +198,6 @@
       "publishedAt": "2026-12-26T13:00:03+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/0Zq8k7R6/s6/ricciardo-and-vettel-in-canada-2.jpg"
-    },
-    {
-      "title": "Ферстаппен не любит зиму, потому что холодно и темно",
-      "url": "https://www.f1news.ru/news/f1-193692.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-26T12:44:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/max_verstappen/193692.jpg"
-    },
-    {
-      "title": "Honda details the reasons behind its struggles in F1 2026",
-      "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-26T09:35:49+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/YvKBzEe6/s6/fernando-alonso-aston-martin-r-2.jpg"
-    },
-    {
-      "title": "Oscar Piastri: First time in my career I had to adapt so much",
-      "url": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-25T15:30:05+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg"
     }
   ]
 }
