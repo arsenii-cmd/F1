@@ -1,6 +1,87 @@
 {
-  "updatedAt": "2026-12-29T03:01:22.190063+00:00",
+  "updatedAt": "2026-12-29T12:42:55.677576+00:00",
   "articles": [
+    {
+      "title": "FIA вновь ужесточает проверки гибкости антикрыльев",
+      "url": "https://www.f1news.ru/tech/193722.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-29T12:32:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/fia/193722.jpg"
+    },
+    {
+      "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
+      "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-29T11:55:55+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg"
+    },
+    {
+      "title": "Полностью подтверждён состав Гонки чемпионов",
+      "url": "https://www.f1news.ru/news/f1-193726.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-29T11:48:00+00:00",
+      "category": "racing",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/lawson_1/193465.webp"
+    },
+    {
+      "title": "Накано ждёт серьёзного прогресса от Aston Martin Honda",
+      "url": "https://www.f1news.ru/news/f1-193721.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-29T11:32:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/astonmartin/193721.jpg"
+    },
+    {
+      "title": "В Сепанге опровергли слухи о замене Бахрейна",
+      "url": "https://www.f1news.ru/news/f1-193723.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-29T10:12:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/190201.jpg"
+    },
+    {
+      "title": "Стелла: Отставание клиентских команд сократится",
+      "url": "https://www.f1news.ru/news/f1-193719.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-29T09:16:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/stella/191755.jpg"
+    },
+    {
+      "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
+      "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-29T08:56:45+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg"
+    },
+    {
+      "title": "13 лет со дня инцидента Михаэля Шумахера в Альпах",
+      "url": "https://www.f1news.ru/news/f1-193718.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-29T08:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/mschumacher/179449.jpg"
+    },
+    {
+      "title": "У Формулы 1 есть запасной план на начало сезона",
+      "url": "https://www.f1news.ru/news/f1-193717.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-29T07:12:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193717.jpg"
+    },
     {
       "title": "В Red Bull продлили контракты с Ваше и Ходжкинсоном",
       "url": "https://www.f1news.ru/news/f1-193716.html",
@@ -101,69 +182,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/YMX3RWG2/s6/max-verstappen-red-bull-racing-2.jpg"
     },
     {
-      "title": "Култхард разочарован результатами Расселла и Пиастри",
-      "url": "https://www.f1news.ru/news/f1-193706.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-28T09:14:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/russell/193706.jpg"
-    },
-    {
-      "title": "Винья: Когда речь о личных причинах – дверь открыта",
-      "url": "https://www.f1news.ru/news/f1-193705.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-28T07:22:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/vigna/193705.jpg"
-    },
-    {
-      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 4.3",
-      "url": "https://www.f1news.ru/novel/predel/193426.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-27T21:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193427.jpg"
-    },
-    {
-      "title": "Дэвидсон о невезении, с которым не смог совладать Расселл",
-      "url": "https://www.f1news.ru/news/f1-193704.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-27T18:52:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/russell/193704.jpg"
-    },
-    {
-      "title": "Ферстаппен: Всё, что я предрекал, в полной мере сбылось",
-      "url": "https://www.f1news.ru/interview/max_verstappen/193703.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-27T17:31:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/max_verstappen/193703.jpg"
-    },
-    {
-      "title": "Новые бизнес-проекты гонщиков Ф1, стартовавшие в 2026-м",
-      "url": "https://www.f1news.ru/news/f1-193702.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-27T15:36:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193702.jpg"
-    },
-    {
-      "title": "Арну: Хорнеру в Ferrari должны предоставить карт-бланш",
-      "url": "https://www.f1news.ru/news/f1-193701.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-27T14:12:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/horner/193701.jpg"
-    },
-    {
       "title": "Verstappen seriously considered F1 retirement in 2026",
       "url": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -180,24 +198,6 @@
       "publishedAt": "2026-12-27T09:54:44+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/0o5PwE7Y/s6/charles-leclerc-ferrari-lewis--3.jpg"
-    },
-    {
-      "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
-      "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-26T15:00:02+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg"
-    },
-    {
-      "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
-      "url": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-26T13:00:03+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8k7R6/s6/ricciardo-and-vettel-in-canada-2.jpg"
     }
   ]
 }
