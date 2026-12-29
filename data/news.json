@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-28T19:11:16.436380+00:00",
+  "updatedAt": "2026-12-29T03:01:22.190063+00:00",
   "articles": [
+    {
+      "title": "В Red Bull продлили контракты с Ваше и Ходжкинсоном",
+      "url": "https://www.f1news.ru/news/f1-193716.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T21:10:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/redbullracing/193716.jpg"
+    },
+    {
+      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 5",
+      "url": "https://www.f1news.ru/novel/predel/193427.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-28T21:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193427.jpg"
+    },
     {
       "title": "Авторы сериала про Гарри Поттера вдохновлялись Ф1",
       "url": "https://www.f1news.ru/news/f1-193715.html",
@@ -146,15 +164,6 @@
       "image": "https://c.f1news.ru/userfiles/horner/193701.jpg"
     },
     {
-      "title": "Вермёлен: Когда Максу нужна помощь, я готов подключиться",
-      "url": "https://www.f1news.ru/news/f1-193700.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-27T13:01:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/max_verstappen/193700.jpg"
-    },
-    {
       "title": "Verstappen seriously considered F1 retirement in 2026",
       "url": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -162,15 +171,6 @@
       "publishedAt": "2026-12-27T11:34:37+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/6O7zvoG6/s6/max-verstappen-red-bull-racing-2.jpg"
-    },
-    {
-      "title": "WRC: Руководителю команды Toyota грозит тюремный срок",
-      "url": "https://www.f1news.ru/news/autosport-193699.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-27T10:46:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193699.jpg"
     },
     {
       "title": "FIA pleased with one aspect of F1's 2026 regulations: \"We do get things right at times\"",
