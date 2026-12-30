@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-30T17:33:47.764398+00:00",
+  "updatedAt": "2026-12-30T22:12:10.537786+00:00",
   "articles": [
+    {
+      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 6.2",
+      "url": "https://www.f1news.ru/novel/predel/193447.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T21:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193427.jpg"
+    },
+    {
+      "title": "Кими Антонелли погонял на картодроме в Дубае",
+      "url": "https://www.f1news.ru/news/f1-193745.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T20:59:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/antonelli/193745.jpg"
+    },
     {
       "title": "Уходящий 2026-й в цифрах и фактах",
       "url": "https://www.f1news.ru/news/f1-193676.html",
@@ -144,24 +162,6 @@
       "publishedAt": "2026-12-29T15:17:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/sulayem/193730.jpg"
-    },
-    {
-      "title": "Брандл: У Сенны был самый яркий природный талант",
-      "url": "https://www.f1news.ru/news/f1-193724.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-29T14:30:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/senna/193724.jpg"
-    },
-    {
-      "title": "Штайнер: Новые моторы V8 не будут звучать как прежде",
-      "url": "https://www.f1news.ru/news/f1-193720.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-29T13:22:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/steiner/190316.jpg"
     },
     {
       "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
