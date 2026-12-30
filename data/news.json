@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-12-30T06:43:26.808364+00:00",
+  "updatedAt": "2026-12-30T17:33:47.764398+00:00",
   "articles": [
+    {
+      "title": "Уходящий 2026-й в цифрах и фактах",
+      "url": "https://www.f1news.ru/news/f1-193676.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T17:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193676.jpg"
+    },
+    {
+      "title": "Раймонд Вермёлен: Важно уверенно начать сезон",
+      "url": "https://www.f1news.ru/news/f1-193739.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T15:02:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/max_verstappen/193380.webp"
+    },
+    {
+      "title": "Ф2: Эмерсон Фиттипальди-младший стал гонщиком LN4",
+      "url": "https://www.f1news.ru/news/autosport-193741.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T14:19:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193741.jpg"
+    },
+    {
+      "title": "Льюис Хэмилтон отправил подарки всем сотрудникам Ferrari",
+      "url": "https://www.f1news.ru/news/f1-193738.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T14:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/hamilton/193738.jpg"
+    },
+    {
+      "title": "Рафаэль Камара покинул Академию Ferrari",
+      "url": "https://www.f1news.ru/news/f1-193740.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T13:21:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/camara_1/192618.jpg"
+    },
+    {
+      "title": "Ferrari – самая дорогая команда Формулы 1",
+      "url": "https://www.f1news.ru/memuar/193736.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T12:10:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/ferrari/193621.webp"
+    },
+    {
+      "title": "Гонщики выбрали лучшего гонщика",
+      "url": "https://www.f1news.ru/news/f1-193737.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T11:05:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193737.jpg"
+    },
+    {
+      "title": "Болельщики получили компенсацию за Вегас’23",
+      "url": "https://www.f1news.ru/news/f1-193735.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T10:22:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193735.jpg"
+    },
+    {
+      "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+      "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2026-12-30T09:13:33+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/2dEoAP3Y/s6/max-verstappen-red-bull-racing-2.jpg"
+    },
+    {
+      "title": "В Ferrari провели переговоры и взяли паузу",
+      "url": "https://www.f1news.ru/news/f1-193733.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T09:10:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/ferrari/193733.jpg"
+    },
+    {
+      "title": "IndyCar: GM и Honda получили первые шасси IR-28",
+      "url": "https://www.f1news.ru/news/autosport-193734.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T08:05:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/193734.jpg"
+    },
+    {
+      "title": "Руководители команд выбрали лучшего гонщика",
+      "url": "https://www.f1news.ru/news/f1-193725.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T07:10:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/max_verstappen/192469.jpg"
+    },
     {
       "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 6.1",
       "url": "https://www.f1news.ru/novel/predel/193428.shtml",
@@ -56,15 +164,6 @@
       "image": "https://c.f1news.ru/userfiles/steiner/190316.jpg"
     },
     {
-      "title": "FIA вновь ужесточает проверки гибкости антикрыльев",
-      "url": "https://www.f1news.ru/tech/193722.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-29T12:32:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/fia/193722.jpg"
-    },
-    {
       "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
       "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -74,42 +173,6 @@
       "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg"
     },
     {
-      "title": "Полностью подтверждён состав Гонки чемпионов",
-      "url": "https://www.f1news.ru/news/f1-193726.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-29T11:48:00+00:00",
-      "category": "racing",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/lawson_1/193465.webp"
-    },
-    {
-      "title": "Накано ждёт серьёзного прогресса от Aston Martin Honda",
-      "url": "https://www.f1news.ru/news/f1-193721.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-29T11:32:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/astonmartin/193721.jpg"
-    },
-    {
-      "title": "В Сепанге опровергли слухи о замене Бахрейна",
-      "url": "https://www.f1news.ru/news/f1-193723.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-29T10:12:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/190201.jpg"
-    },
-    {
-      "title": "Стелла: Отставание клиентских команд сократится",
-      "url": "https://www.f1news.ru/news/f1-193719.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-29T09:16:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/stella/191755.jpg"
-    },
-    {
       "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
       "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -117,60 +180,6 @@
       "publishedAt": "2026-12-29T08:56:45+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg"
-    },
-    {
-      "title": "13 лет со дня инцидента Михаэля Шумахера в Альпах",
-      "url": "https://www.f1news.ru/news/f1-193718.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/mschumacher/179449.jpg"
-    },
-    {
-      "title": "У Формулы 1 есть запасной план на начало сезона",
-      "url": "https://www.f1news.ru/news/f1-193717.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-29T07:12:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193717.jpg"
-    },
-    {
-      "title": "В Red Bull продлили контракты с Ваше и Ходжкинсоном",
-      "url": "https://www.f1news.ru/news/f1-193716.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-28T21:10:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/redbullracing/193716.jpg"
-    },
-    {
-      "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 5",
-      "url": "https://www.f1news.ru/novel/predel/193427.shtml",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-28T21:00:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193427.jpg"
-    },
-    {
-      "title": "Авторы сериала про Гарри Поттера вдохновлялись Ф1",
-      "url": "https://www.f1news.ru/news/f1-193715.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-28T18:56:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193715.jpg"
-    },
-    {
-      "title": "Алекс Элбон рад, что его технический арсенал стал богаче",
-      "url": "https://www.f1news.ru/news/f1-193714.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-28T17:49:00+00:00",
-      "category": "tech",
-      "image": "https://c.f1news.ru/userfiles/albon_1/193714.jpg"
     },
     {
       "title": "The crucial lesson Perez didn’t expect to learn at Cadillac",
@@ -189,15 +198,6 @@
       "publishedAt": "2026-12-28T09:14:06+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/YMX3RWG2/s6/max-verstappen-red-bull-racing-2.jpg"
-    },
-    {
-      "title": "Verstappen seriously considered F1 retirement in 2026",
-      "url": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-27T11:34:37+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/6O7zvoG6/s6/max-verstappen-red-bull-racing-2.jpg"
     }
   ]
 }
