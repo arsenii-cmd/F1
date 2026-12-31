@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-30T22:12:10.537786+00:00",
+  "updatedAt": "2026-12-31T06:40:26.560432+00:00",
   "articles": [
+    {
+      "title": "Ландо Норрис – кавалер Ордена Британской империи",
+      "url": "https://www.f1news.ru/news/f1-193746.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2026-12-30T23:07:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/norris/187714.webp"
+    },
     {
       "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 6.2",
       "url": "https://www.f1news.ru/novel/predel/193447.shtml",
@@ -153,15 +162,6 @@
       "publishedAt": "2026-12-29T15:34:20+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg"
-    },
-    {
-      "title": "Сулайем готов ограничить зарплаты пилотов",
-      "url": "https://www.f1news.ru/news/f1-193730.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-29T15:17:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/sulayem/193730.jpg"
     },
     {
       "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
