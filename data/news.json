@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2027-01-01T01:26:29.478361+00:00",
+  "updatedAt": "2027-01-01T12:54:31.480389+00:00",
   "articles": [
+    {
+      "title": "Сезон 2027: Поправки к регламенту",
+      "url": "https://www.f1news.ru/Championship/2027/reglament.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2027-01-01T12:00:00+00:00",
+      "category": "tech",
+      "image": "https://c.f1news.ru/userfiles/fia/192799.jpg"
+    },
+    {
+      "title": "Команды поздравляют болельщиков с Новым годом",
+      "url": "https://www.f1news.ru/news/f1-193757.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2027-01-01T11:11:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193757.jpg"
+    },
+    {
+      "title": "До начала зимних тестов 54 дня",
+      "url": "https://www.f1news.ru/news/f1-193707.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2027-01-01T10:27:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193707.jpg"
+    },
+    {
+      "title": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
+      "url": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "language": "en",
+      "publishedAt": "2027-01-01T09:12:13+00:00",
+      "category": "teams",
+      "image": "https://cdn-1.motorsport.com/images/amp/25dLjXn0/s6/max-verstappen-red-bull-racing.jpg"
+    },
+    {
+      "title": "Лео Турини расставляет оценки",
+      "url": "https://www.f1news.ru/news/f1-193756.html",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2027-01-01T09:08:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/antonelli/193381.webp"
+    },
     {
       "title": "Новогодний гороскоп на 2027-й: Что обещают звёзды?",
       "url": "https://www.f1news.ru/memuar/193743.shtml",
@@ -128,42 +173,6 @@
       "image": "https://c.f1news.ru/gallery/article-photo/userfiles/max_verstappen/192135.webp"
     },
     {
-      "title": "Ferrari усиливает отдел мотористов",
-      "url": "https://www.f1news.ru/news/f1-193748.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-31T09:12:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/vigna/193575.webp"
-    },
-    {
-      "title": "31 декабря – день рождения Германа Тильке",
-      "url": "https://www.f1news.ru/news/f1-179465.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-31T08:27:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/tilke/111906.jpg"
-    },
-    {
-      "title": "На «24 часа Дайтоны» впервые проданы все билеты",
-      "url": "https://www.f1news.ru/news/autosport-193747.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-31T07:37:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/193747.jpg"
-    },
-    {
-      "title": "Ландо Норрис – кавалер Ордена Британской империи",
-      "url": "https://www.f1news.ru/news/f1-193746.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-30T23:07:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/gallery/article-photo/userfiles/norris/187714.webp"
-    },
-    {
       "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
       "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
@@ -189,15 +198,6 @@
       "publishedAt": "2026-12-29T11:55:55+00:00",
       "category": "teams",
       "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg"
-    },
-    {
-      "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
-      "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "language": "en",
-      "publishedAt": "2026-12-29T08:56:45+00:00",
-      "category": "teams",
-      "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg"
     }
   ]
 }
