@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2027-01-01T22:18:41.383754+00:00",
+  "updatedAt": "2027-01-02T06:39:15.493495+00:00",
   "articles": [
+    {
+      "title": "Архив: Льюис Хэмилтон о своём наследии в Формуле 1",
+      "url": "https://www.f1news.ru/interview/hamilton/121676.shtml",
+      "source": "F1News",
+      "language": "ru",
+      "publishedAt": "2027-01-02T06:00:00+00:00",
+      "category": "teams",
+      "image": "https://c.f1news.ru/userfiles/193727.jpg"
+    },
     {
       "title": "Предел сцепления. Часть 1. Стартовая решётка. Глава 7.2",
       "url": "https://www.f1news.ru/novel/predel/193449.shtml",
@@ -162,15 +171,6 @@
       "publishedAt": "2026-12-31T14:25:00+00:00",
       "category": "teams",
       "image": "https://c.f1news.ru/userfiles/sainz-junior/193149.jpg"
-    },
-    {
-      "title": "Макс Ферстаппен – лидер голосования «Гонщик дня»",
-      "url": "https://www.f1news.ru/news/f1-193710.html",
-      "source": "F1News",
-      "language": "ru",
-      "publishedAt": "2026-12-31T13:15:00+00:00",
-      "category": "teams",
-      "image": "https://c.f1news.ru/userfiles/max_verstappen/193710.jpg"
     },
     {
       "title": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
